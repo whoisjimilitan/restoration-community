@@ -29,8 +29,15 @@ FILES = [
     "images/counsel/visit-jesus-in-his-word-og.jpg", "images/counsel/visit-jesus-in-his-word-post.jpg", "images/counsel/visit-jesus-in-his-word-status.jpg",
     "images/counsel/your-testimony-is-a-weapon-og.jpg", "images/counsel/your-testimony-is-a-weapon-post.jpg", "images/counsel/your-testimony-is-a-weapon-status.jpg",
     "images/counsel/wait-for-gods-time-og.jpg", "images/counsel/wait-for-gods-time-post.jpg", "images/counsel/wait-for-gods-time-status.jpg",
+    "images/counsel/can-last-minute-faith-save-you-og.jpg", "images/counsel/can-last-minute-faith-save-you-post.jpg", "images/counsel/can-last-minute-faith-save-you-status.jpg",
+    "images/counsel/is-your-heart-right-with-god-og.jpg", "images/counsel/is-your-heart-right-with-god-post.jpg", "images/counsel/is-your-heart-right-with-god-status.jpg",
+    "images/counsel/keep-crying-out-in-faith-og.jpg", "images/counsel/keep-crying-out-in-faith-post.jpg", "images/counsel/keep-crying-out-in-faith-status.jpg",
+    "images/counsel/plead-guilty-and-be-set-free-og.jpg", "images/counsel/plead-guilty-and-be-set-free-post.jpg", "images/counsel/plead-guilty-and-be-set-free-status.jpg",
+    "images/counsel/put-your-faith-into-practice-og.jpg", "images/counsel/put-your-faith-into-practice-post.jpg", "images/counsel/put-your-faith-into-practice-status.jpg",
+    "images/counsel/say-what-the-bible-says-about-you-og.jpg", "images/counsel/say-what-the-bible-says-about-you-post.jpg", "images/counsel/say-what-the-bible-says-about-you-status.jpg",
+    "images/counsel/where-is-your-treasure-og.jpg", "images/counsel/where-is-your-treasure-post.jpg", "images/counsel/where-is-your-treasure-status.jpg",
     "images/partner/listening-phone.jpg", "images/partner/listening-wide.jpg",
-    "index.html", "accra.html", "counsel.html", "counsel/value-in-challenges.html", "counsel/warfare-and-salvation.html", "counsel/one-anothers-strength.html", "counsel/your-past-is-over.html", "counsel/do-your-words-build-others-up.html", "counsel/remember-your-dream.html", "counsel/let-go-of-offence.html", "counsel/visit-jesus-in-his-word.html", "counsel/your-testimony-is-a-weapon.html", "counsel/wait-for-gods-time.html", "privacy.html", "partner.html", "404.html", "robots.txt",
+    "index.html", "accra.html", "counsel.html", "counsel/value-in-challenges.html", "counsel/warfare-and-salvation.html", "counsel/one-anothers-strength.html", "counsel/your-past-is-over.html", "counsel/do-your-words-build-others-up.html", "counsel/remember-your-dream.html", "counsel/let-go-of-offence.html", "counsel/visit-jesus-in-his-word.html", "counsel/your-testimony-is-a-weapon.html", "counsel/wait-for-gods-time.html", "counsel/can-last-minute-faith-save-you.html", "counsel/is-your-heart-right-with-god.html", "counsel/keep-crying-out-in-faith.html", "counsel/plead-guilty-and-be-set-free.html", "counsel/put-your-faith-into-practice.html", "counsel/say-what-the-bible-says-about-you.html", "counsel/where-is-your-treasure.html", "privacy.html", "partner.html", "404.html", "robots.txt",
     "video/hero-loop.mp4", "video/brother-jimi-trailer.mp4",
 ]
 SLOT = re.compile(r'<(\w+)([^>]*?)\sdata-slot="(\w+)"([^>]*)>(.*?)</\1>', re.S)

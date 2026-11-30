@@ -12,7 +12,14 @@ window.LETTERS = [
   { date: "2026-11-27", slug: "let-go-of-offence", title: "Let go of offence" },
   { date: "2026-11-28", slug: "visit-jesus-in-his-word", title: "Visit Jesus in His Word" },
   { date: "2026-11-29", slug: "your-testimony-is-a-weapon", title: "Your testimony is a weapon" },
-  { date: "2026-11-30", slug: "wait-for-gods-time", title: "Wait for God’s time" }
+  { date: "2026-11-30", slug: "wait-for-gods-time", title: "Wait for God’s time" },
+  { date: "2026-12-01", slug: "say-what-the-bible-says-about-you", title: "Say what the Bible says about you" },
+  { date: "2026-12-02", slug: "plead-guilty-and-be-set-free", title: "Plead guilty and be set free" },
+  { date: "2026-12-03", slug: "can-last-minute-faith-save-you", title: "Can last-minute faith save you?" },
+  { date: "2026-12-04", slug: "put-your-faith-into-practice", title: "Put your faith into practice" },
+  { date: "2026-12-05", slug: "where-is-your-treasure", title: "Where is your treasure?" },
+  { date: "2026-12-06", slug: "keep-crying-out-in-faith", title: "Keep crying out in faith" },
+  { date: "2026-12-07", slug: "is-your-heart-right-with-god", title: "Is your heart right with God?" }
 ];
 /* Today's letter: the latest one whose date has arrived (5 a.m. Accra time = 05:00 UTC). */
 window.todaysLetter = function(){
