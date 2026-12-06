@@ -91,10 +91,14 @@ ol span{display:block;margin-top:4px;font-size:14px;color:var(--dim)}
   </div>
 </main>
 <footer>
-  <div class="wrap foot"><p><a class="back" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Brother Jimi</a></p><nav aria-label="More"><a href="https://wa.me/2349025728164?text=My%20name%20is%20" target="_blank" rel="noopener">Prayer and counselling</a><a href="/privacy">Privacy</a></nav></div>
+  <div class="wrap foot"><p><a class="back" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Brother Jimi</a></p><nav aria-label="More"><a data-next href="/accra">City Encounters</a><a href="/privacy">Privacy</a></nav></div>
 </footer>
 <script src="/assets/letters.js"></script>
 <script>
+/* The coming city, set once in letters.js. Before it: its city and date. After it: "City Encounters". */
+(function(){ var nx=document.querySelector('[data-next]'), ev=window.NEXT_ENCOUNTER;
+  if(nx&&ev&&ev.href) nx.href=ev.href;
+  if(nx&&ev&&ev.label&&!(ev.until&&new Date().toISOString().slice(0,10)>ev.until)) nx.textContent=ev.label; })();
 /* Newest first, and never a letter before its morning */
 (function(){ var t=window.todaysLetter&&window.todaysLetter(), ol=document.querySelector('[data-list]'); if(!t||!ol) return;
   var M=['January','February','March','April','May','June','July','August','September','October','November','December'];
