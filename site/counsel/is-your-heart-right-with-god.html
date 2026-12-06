@@ -67,7 +67,7 @@ p{margin:0}
 .foot{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 24px;padding-top:32px;padding-bottom:calc(40px + env(safe-area-inset-bottom));font-size:14px;line-height:1.6;color:var(--dim)}
 .foot a{color:inherit;text-decoration:none}
 .foot a:hover{color:var(--ink)}
-.foot nav{display:flex;gap:22px}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}.foot nav a{white-space:nowrap}
 @media (min-width:720px){.foot{flex-direction:row;justify-content:space-between;align-items:center}}
 
 @media (min-width:600px){
@@ -137,6 +137,10 @@ p{margin:0}
 .letter .key{text-indent:0;margin:.8em 0}
 .letter .ref{font-style:normal;font-variant:small-caps;letter-spacing:.06em;font-size:16px;margin-top:8px;color:var(--ink-2)}
 .letter .today{margin-top:1.6em;text-indent:0}
+.ask{margin:0;padding-top:56px;font:400 18px/1.55 "Caslon",Georgia,serif;color:var(--ink-2)}
+.more{display:flex;flex-wrap:wrap;gap:10px 22px;padding-top:56px;font-size:15px}
+.more a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.ask a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .letter .today b{font-weight:400;font-variant:small-caps;letter-spacing:.06em;font-size:1.05em}
 </style>
 </head>
@@ -161,6 +165,10 @@ p{margin:0}
       <p>How can your heart be right with God? When we come with repentance and faith, we stop looking at our sins and failures, and we begin to look at our righteousness in Christ.</p>
       <p class="close">It was on the Cross of Calvary that Jesus made us right with God.</p>
       <p class="today"><b>Today, pray:</b> Lord Jesus, settle my heart before You. Thank You that on the Cross You made me right with God. Amen.</p>
+    </div>
+    <p class="ask wrap">If you need prayer or counselling, <a href="https://wa.me/2349025728164?text=My%20name%20is%20" target="_blank" rel="noopener">call me on WhatsApp</a>.</p>
+    <div class="next wrap">
+      <a class="btn follow" href="https://whatsapp.com/channel/0029VbCgjedBA1f6YQ0DvB3s" target="_blank" rel="noopener">Get tomorrow&rsquo;s letter on WhatsApp</a>
     </div>
     </div>
   </article>
@@ -190,18 +198,22 @@ p{margin:0}
   </section>
 
   <div class="col">
-  <div class="next wrap">
-    <a class="btn follow" href="https://whatsapp.com/channel/0029VbCgjedBA1f6YQ0DvB3s" target="_blank" rel="noopener">Get tomorrow&rsquo;s letter on WhatsApp</a>
-  </div>
+  <nav class="more wrap" aria-label="Letters"><a data-prev hidden>Yesterday&rsquo;s letter</a><a data-today hidden>Today&rsquo;s letter</a><a href="/counsel/letters">All letters</a></nav>
 
   <footer class="wrap foot">
-    <p><a class="back" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Brother Jimi</a></p><nav aria-label="More"><a data-next hidden></a><a href="/privacy">Privacy</a></nav>
+    <p><a class="back" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Brother Jimi</a></p><nav aria-label="More"><a data-next hidden></a><a href="https://wa.me/2349025728164?text=My%20name%20is%20" target="_blank" rel="noopener">Prayer and counselling</a><a href="/privacy">Privacy</a></nav>
   </footer>
   </div>
 </main>
 
 <script src="/assets/letters.js"></script>
 <script>
+/* The way to other letters: on today's letter, yesterday's; on an older one, today's */
+(function(){ var me=document.querySelector('time[datetime]'), t=window.todaysLetter&&window.todaysLetter(), L=window.LETTERS||[];
+  if(!me||!t) return; var d=me.getAttribute('datetime'), i=-1;
+  L.forEach(function(l,k){ if(l.date===d) i=k; });
+  var a=document.querySelector(d===t.date?'[data-prev]':'[data-today]'), to=d===t.date?L[i-1]:t;
+  if(a&&to){ a.href='/counsel/'+to.slug; a.hidden=false; } })();
 /* Before its morning, a letter is not shown: send the reader to today's */
 (function(){ var me=document.querySelector('time[datetime]'), t=window.todaysLetter&&window.todaysLetter();
   if(me&&t&&me.getAttribute('datetime')>t.date) location.replace('/counsel/'+t.slug); })();

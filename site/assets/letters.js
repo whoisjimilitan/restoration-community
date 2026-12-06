@@ -30,4 +30,4 @@ window.todaysLetter = function(){
 
 /* The coming city encounter, linked in every letter's footer. Change this one line for the next city.
    The link hides itself after the "until" date. */
-window.NEXT_ENCOUNTER = { label: "Accra, 11 December", href: "/accra", until: "2026-12-11" };
+window.NEXT_ENCOUNTER = { label: "City Encounters", href: "/accra", until: "2026-12-11" };

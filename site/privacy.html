@@ -50,7 +50,7 @@ main .wrap{padding-top:16px;padding-bottom:40px}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 24px;padding-top:32px;padding-bottom:calc(40px + env(safe-area-inset-bottom));font-size:14px;line-height:1.6;color:var(--dim)}
 .foot a{color:inherit;text-decoration:none}
 .foot a:hover{color:var(--ink)}
-.foot nav{display:flex;gap:22px}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}.foot nav a{white-space:nowrap}
 @media (min-width:720px){:root{--gut:32px}.row{grid-template-columns:102px minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 .foot .back svg{display:inline-block;width:15px;height:15px;margin-right:8px;vertical-align:-2px}
@@ -76,14 +76,14 @@ main .wrap{padding-top:16px;padding-bottom:40px}
           <h2>Only what you send me</h2>
           <p>When you register for a City Encounter, WhatsApp opens with a message you send yourself. Your name, region and number arrive in that message. Only I and the host team read it.</p>
           <p>The daily counsel is free to read here and on my WhatsApp Channel. On the Channel, I never see your number.</p>
-          <p>Anything else you send me, a prayer request or a reply, is read only by me.</p>
+          <p>Anything else you send me, a prayer request, a request for counselling or a reply, is read only by me.</p>
         </div>
       </li>
       <li class="row">
         <span class="k">Never</span>
         <div class="v">
           <h2>No selling, no tracking</h2>
-          <p>I never sell, rent or share your details. This site has no adverts and no tracking.</p>
+          <p>I never sell, rent or share your details. This site has no adverts and no tracking. It counts visits without cookies, so I can see how many people read, but never who.</p>
           <p>Your phone remembers one small thing for you: that you have sent a letter to your pastor, so you are not asked again. It stays on your phone.</p>
         </div>
       </li>
@@ -98,13 +98,13 @@ main .wrap{padding-top:16px;padding-bottom:40px}
 
     <div class="small">
       <p>Scripture quotations are taken from The Holy Bible, New International Version&reg; NIV&reg;. Copyright &copy; 1973, 1978, 1984, 2011 by Biblica, Inc.&trade; Used by permission. All rights reserved worldwide.</p>
-      <p>Last updated 23 November 2026.</p>
+      <p>Last updated 6 December 2026.</p>
     </div>
   </div>
 </main>
 
 <footer>
-  <div class="wrap foot"><p><a class="back" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Brother Jimi</a></p></div>
+  <div class="wrap foot"><p><a class="back" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Brother Jimi</a></p><nav aria-label="More"><a href="https://wa.me/2349025728164?text=My%20name%20is%20" target="_blank" rel="noopener">Prayer and counselling</a></nav></div>
 </footer>
 </body>
 </html>
