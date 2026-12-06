@@ -206,7 +206,7 @@ p{margin:0}
   <nav class="more wrap" aria-label="Letters"><a data-prev hidden>Yesterday&rsquo;s letter</a><a data-today hidden>Today&rsquo;s letter</a><a href="/counsel/letters">All letters</a></nav>
 
   <footer class="wrap foot">
-    <p><a class="back" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Brother Jimi</a></p><nav aria-label="More"><a href="https://wa.me/2349025728164?text=My%20name%20is%20" target="_blank" rel="noopener">Prayer and counselling</a><a href="/privacy">Privacy</a></nav>
+    <p><a class="back" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Brother Jimi</a></p><nav aria-label="More"><a data-next href="/accra">City Encounters</a><a href="/privacy">Privacy</a></nav>
   </footer>
   </div>
 </main>
@@ -268,9 +268,11 @@ p{margin:0}
   count();
   $('[data-pastor]').addEventListener('click',function(){ try{ localStorage.setItem('counsel-pastor','1'); }catch(e){} });
   $$('.ways button').forEach(function(b){ b.addEventListener('click',function(){ b.parentNode.classList.add('done'); count(); }); });
-  /* The coming city, set once in letters.js, so old letters never go out of date */
+  /* The coming city, set once in letters.js, so old letters never go out of date.
+     Before it: its city and date. After it, or with no city set: "City Encounters". */
   var nx=$('[data-next]'), ev=window.NEXT_ENCOUNTER;
-  if(nx&&ev&&ev.label&&!(ev.until&&new Date().toISOString().slice(0,10)>ev.until)){ nx.textContent=ev.label; nx.href=ev.href; nx.hidden=false; }
+  if(nx&&ev&&ev.href) nx.href=ev.href;
+  if(nx&&ev&&ev.label&&!(ev.until&&new Date().toISOString().slice(0,10)>ev.until)) nx.textContent=ev.label;
 })();
 </script>
 
