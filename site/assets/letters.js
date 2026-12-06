@@ -19,7 +19,14 @@ window.LETTERS = [
   { date: "2026-12-04", slug: "put-your-faith-into-practice", title: "Put your faith into practice" },
   { date: "2026-12-05", slug: "where-is-your-treasure", title: "Where is your treasure?" },
   { date: "2026-12-06", slug: "keep-crying-out-in-faith", title: "Keep crying out in faith" },
-  { date: "2026-12-07", slug: "is-your-heart-right-with-god", title: "Is your heart right with God?" }
+  { date: "2026-12-07", slug: "is-your-heart-right-with-god", title: "Is your heart right with God?" },
+  { date: "2026-12-08", slug: "dont-use-jesus-name-as-a-spell", title: "Don’t use Jesus’ name as a spell" },
+  { date: "2026-12-09", slug: "the-best-place-you-can-ever-be", title: "The best place you can ever be" },
+  { date: "2026-12-10", slug: "who-is-sailing-your-boat", title: "Who is sailing your boat?" },
+  { date: "2026-12-11", slug: "accept-your-miracle-by-faith", title: "Accept your miracle by faith" },
+  { date: "2026-12-12", slug: "let-your-words-be-few", title: "Let your words be few" },
+  { date: "2026-12-13", slug: "the-whole-counsel-of-god", title: "Do you want the whole counsel of God?" },
+  { date: "2026-12-14", slug: "overcome-your-fear", title: "Overcome your fear" }
 ];
 /* Today's letter: the latest one whose date has arrived (5 a.m. Accra time = 05:00 UTC). */
 window.todaysLetter = function(){
