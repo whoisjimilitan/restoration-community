@@ -169,7 +169,7 @@ p{margin:0}
       <p>In this parable, the foolish virgins waited until the bridegroom was about to arrive before trying to get the oil they needed. By the time they returned, the door was shut.</p>
       <p>The Bible makes us understand that faith is not a panic button we push only when we are in trouble. It is a lifestyle of trusting in God.</p>
       <p class="close">Do not wait until trouble comes before you begin to take your relationship with Jesus Christ seriously. Let Him be your whole life, not just a part of it.</p>
-      <p class="today"><b>Today, pray:</b> Lord Jesus Christ, forgive me for the times I have neglected my walk with You. Teach me to walk faithfully, every day of my life. Amen.</p>
+      <p class="today"><b>Today, pray:</b> Lord Jesus, I don’t want to come to You only when I am in trouble. Walk with me every day. Amen.</p>
     </div>
     <div class="next wrap">
       <a class="btn follow" href="https://whatsapp.com/channel/0029VbCgjedBA1f6YQ0DvB3s" target="_blank" rel="noopener">Get tomorrow&rsquo;s letter on WhatsApp</a>
@@ -180,15 +180,13 @@ p{margin:0}
 
   <section class="bring" aria-labelledby="bring-title">
     <div class="col"><div class="in wrap">
-      <h2 id="bring-title">Become an evangelist.</h2>
-      <p class="plain">This letter goes as far as you share it.<br>Each one takes a moment.</p>
+      <h2 id="bring-title">Who needs this today?</h2>
       <ol class="ways">
         <li><button type="button" data-send><span class="n">1</span><span>Send it to someone</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
         <li><button type="button" data-status><span class="n">2</span><span>Post it to my Status</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
       </ol>
       <p class="hint" data-hint hidden>The link is copied. When you post the picture, paste it as your caption so people can read the letter.</p>
-      <p class="tally" data-tally aria-live="polite">0 of 2 done</p>
-      <p class="on">Then share it everywhere else</p>
+      <p class="on">Or share it here</p>
       <div class="icons">
         <a data-share="whatsapp" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A7.8 7.8 0 1 1 8.4 18.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></a>
         <a data-share="facebook" target="_blank" rel="noopener" aria-label="Share on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5h2V5h-2.4C11 5 10 6.6 10 8.8V10.5H8V14h2v6h3.5v-6H16l.5-3.5h-3V9.3c0-.5.3-.8.5-.8z" fill="currentColor"/></svg></a>
@@ -259,10 +257,7 @@ p{margin:0}
     }).catch(function(){ location.href=src; });
   });
   /* The two tasks tick off as they are done */
-  var tally=$('[data-tally]');
-  function count(){ var n=$$('.ways .done').length; tally.textContent=n<2?n+' of 2 done':'Both done. Thank you, evangelist.'; }
-  count();
-  $$('.ways button').forEach(function(b){ b.addEventListener('click',function(){ b.parentNode.classList.add('done'); count(); }); });
+  $$('.ways button').forEach(function(b){ b.addEventListener('click',function(){ b.parentNode.classList.add('done'); }); });
   /* The coming city, set once in letters.js, so old letters never go out of date.
      Before it: its city and date. After it, or with no city set: "City Encounters". */
   var nx=$('[data-next]'), ev=window.NEXT_ENCOUNTER;
