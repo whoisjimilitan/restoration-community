@@ -52,6 +52,8 @@ main .wrap{padding-top:16px;padding-bottom:40px}
 .foot a:hover{color:var(--ink)}
 .foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}.foot nav a{white-space:nowrap}
 .foot a{display:inline-block;padding:11px 0;margin:-11px 0}
+.foot{justify-content:flex-start;align-items:baseline;gap:8px 22px}
+@media (max-width:379px){.foot{font-size:13px;gap:8px 18px}}
 @media (min-width:720px){:root{--gut:32px}.row{grid-template-columns:102px minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 .foot .back svg{display:inline-block;width:15px;height:15px;margin-right:8px;vertical-align:-2px}
