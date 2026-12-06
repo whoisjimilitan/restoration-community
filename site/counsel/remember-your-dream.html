@@ -137,9 +137,9 @@ p{margin:0}
 .letter .key{text-indent:0;margin:.8em 0}
 .letter .ref{font-style:normal;font-variant:small-caps;letter-spacing:.06em;font-size:16px;margin-top:8px;color:var(--ink-2)}
 .letter .today{margin-top:1.6em;text-indent:0}
-.letter{padding-bottom:0}
-.ask{margin:0;padding-top:30px;font:400 18px/1.55 "Caslon",Georgia,serif;color:var(--ink-2)}
-.next{padding-top:72px;padding-bottom:0}
+.next{padding-top:48px;padding-bottom:0}
+.callme{margin:20px 0 0;text-align:center;font-size:15px;line-height:1.5;color:var(--ink-2)}
+.callme a{display:inline-block;white-space:nowrap;padding:11px 0;margin:-11px 0;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .more{display:flex;flex-wrap:wrap;gap:10px 22px;padding-top:56px;font-size:15px}
 .more a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .more a,.foot a{display:inline-block;padding:11px 0;margin:-11px 0}
@@ -174,9 +174,9 @@ p{margin:0}
       <p class="close">For you to walk toward your future, your future has to move into you first.</p>
       <p class="today"><b>Today, pray:</b> Lord, my situation looks bigger than me. Let me see it from Your side, as David did, and keep my dream alive. Amen.</p>
     </div>
-    <p class="ask wrap">If you need prayer or counselling, <a href="https://wa.me/2349025728164?text=My%20name%20is%20" target="_blank" rel="noopener">call me on WhatsApp</a>.</p>
     <div class="next wrap">
       <a class="btn follow" href="https://whatsapp.com/channel/0029VbCgjedBA1f6YQ0DvB3s" target="_blank" rel="noopener">Get tomorrow&rsquo;s letter on WhatsApp</a>
+      <p class="callme">Need prayer or counselling? <a href="https://wa.me/2349025728164?text=My%20name%20is%20" target="_blank" rel="noopener">Call me on WhatsApp</a></p>
     </div>
     </div>
   </article>
@@ -188,10 +188,9 @@ p{margin:0}
       <ol class="ways">
         <li><button type="button" data-send><span class="n">1</span><span>Send it to someone</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
         <li><button type="button" data-status><span class="n">2</span><span>Post it to my Status</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
-        <li><button type="button" data-pastor><span class="n">3</span><span>Send it to my pastor</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
       </ol>
       <p class="hint" data-hint hidden>The link is copied. When you post the picture, paste it as your caption so people can read the letter.</p>
-      <p class="tally" data-tally aria-live="polite">0 of 3 done</p>
+      <p class="tally" data-tally aria-live="polite">0 of 2 done</p>
       <p class="on">Then share it everywhere else</p>
       <div class="icons">
         <a data-share="whatsapp" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A7.8 7.8 0 1 1 8.4 18.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></a>
@@ -229,7 +228,7 @@ p{margin:0}
 (function(){
   var $=function(q){return document.querySelector(q)}, $$=function(q){return [].slice.call(document.querySelectorAll(q))};
   var title=document.querySelector('h1').textContent, url=document.querySelector('link[rel=canonical]').href, enc=encodeURIComponent;
-  var msg=title+'\n'+url, pastor='I thought this might be for you. '+url, copied=$('[data-copied]');
+  var msg=title+'\n'+url, copied=$('[data-copied]');
   var links={
     whatsapp:'https://wa.me/?text='+enc(msg),
     facebook:'https://www.facebook.com/sharer/sharer.php?u='+enc(url),
@@ -248,7 +247,6 @@ p{margin:0}
     else window.open('https://wa.me/?text='+enc(text),'_blank','noopener');
   }
   $('[data-send]').addEventListener('click',function(){ send(msg); });
-  $('[data-pastor]').addEventListener('click',function(){ send(pastor); });
   /* Status: hand the letter's picture to the phone's share sheet, or save it */
   $('[data-status]').addEventListener('click',function(){
     /* The picture goes with the link: copied first (while the tap still counts), and passed as the caption where the phone allows */
@@ -263,13 +261,10 @@ p{margin:0}
       document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(a.href); },4000);
     }).catch(function(){ location.href=src; });
   });
-  /* The tasks tick off as they are done. Sending to a pastor is remembered on the reader's own phone
-     (nothing is sent anywhere), so a returning reader finds it already ticked and has two left. */
+  /* The two tasks tick off as they are done */
   var tally=$('[data-tally]');
-  function count(){ var n=$$('.ways .done').length; tally.textContent=n<3?n+' of 3 done':'All three done. Thank you, evangelist.'; }
-  try{ if(localStorage.getItem('counsel-pastor')==='1') $('[data-pastor]').parentNode.classList.add('done'); }catch(e){}
+  function count(){ var n=$$('.ways .done').length; tally.textContent=n<2?n+' of 2 done':'Both done. Thank you, evangelist.'; }
   count();
-  $('[data-pastor]').addEventListener('click',function(){ try{ localStorage.setItem('counsel-pastor','1'); }catch(e){} });
   $$('.ways button').forEach(function(b){ b.addEventListener('click',function(){ b.parentNode.classList.add('done'); count(); }); });
   /* The coming city, set once in letters.js, so old letters never go out of date.
      Before it: its city and date. After it, or with no city set: "City Encounters". */
