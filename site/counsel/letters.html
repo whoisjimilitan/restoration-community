@@ -14,62 +14,82 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f4efe6">
+<meta name="theme-color" content="#0b0a09">
 <link rel="canonical" href="https://brotherjimi.com/counsel/letters">
 <link rel="icon" href="/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <style>
 @font-face{font-family:"Albert Sans";src:url(/assets/fonts/albert-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Caslon";src:url(/assets/fonts/libre-caslon-text-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-/* All letters: daylight, like every letter. The titles are his words, so they are set in Caslon. */
-:root{--night:#0b0a09;--paper:#f4efe6;--ink:#0b0a09;--ink-2:#4a443c;--dim:#8f8678;--sans:"Albert Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--gut:20px;color-scheme:light}
+/* All letters, built to DESIGN-RULES.md, the same way every page moves: the night, the dust, then daylight.
+   The titles are his words, so they are set in Caslon. One button: the way to tomorrow's letter. */
+:root{--night:#0b0a09;--bone:#ece5d8;--soft:#c9c0b1;--paper:#f4efe6;--ink:#0b0a09;--ink-2:#4a443c;--dim:#8f8678;
+  --sans:"Albert Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--gut:20px;color-scheme:light}
 *{box-sizing:border-box}
-html{background:var(--paper)}
-body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+p{margin:0;text-wrap:pretty}
+html{background:var(--paper);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-p{margin:0}
-.wrap{width:100%;max-width:600px;margin:0 auto;padding-left:max(var(--gut),env(safe-area-inset-left));padding-right:max(var(--gut),env(safe-area-inset-right))}
-main{flex:1}
-main .wrap{padding-top:calc(56px + env(safe-area-inset-top));padding-bottom:56px}
-.kicker{font:500 12px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--ink-2)}
-h1{margin:18px 0 0;font:300 clamp(40px,11vw,64px)/1.02 var(--sans);letter-spacing:-.02em}
-ol{list-style:none;margin:40px 0 0;padding:0;display:flex;flex-direction:column;gap:22px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:2px}
+.wrap{max-width:600px;margin:0 auto;padding-left:max(var(--gut),env(safe-area-inset-left));padding-right:max(var(--gut),env(safe-area-inset-right))}
+.dark{background:var(--night);color:var(--bone)}
+.dark .wrap{padding-top:calc(56px + env(safe-area-inset-top));padding-bottom:8px}
+h1{margin:0;font:300 clamp(44px,12.5vw,72px)/1 var(--sans);letter-spacing:-.02em}
+.lede{margin-top:16px;font:400 clamp(19px,5vw,23px)/1.4 var(--sans);letter-spacing:-.01em;color:var(--soft);max-width:20em}
+.dust{display:block;width:100%;max-width:100%;height:clamp(140px,18vw,300px);object-fit:cover;object-position:50% 0;margin-top:-1px;background:var(--night)}
+main .wrap{padding-top:8px;padding-bottom:16px}
+ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:26px}
 ol a{font:400 21px/1.35 "Caslon",Georgia,serif;text-decoration:none}
 ol a:hover{text-decoration:underline;text-underline-offset:4px}
 ol span{display:block;margin-top:4px;font-size:14px;color:var(--dim)}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 24px;padding-top:32px;padding-bottom:calc(40px + env(safe-area-inset-bottom));font-size:14px;color:var(--dim)}
-.foot a{text-decoration:none}
-.foot nav{display:flex;flex-wrap:wrap;gap:10px 22px}
+.next{padding-top:64px;padding-bottom:56px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;height:56px;border-radius:4px;background:transparent;color:var(--ink);border:1.5px solid var(--ink);font:600 16px/1 var(--sans);letter-spacing:.02em;text-decoration:none;transition:background .2s}
+.btn:hover{background:var(--ink);color:var(--bone)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;padding-top:32px;padding-bottom:calc(40px + env(safe-area-inset-bottom));font-size:14px;line-height:1.6;color:var(--dim)}
+.foot a{color:inherit;text-decoration:none}
+.foot .back svg{display:inline-block;width:15px;height:15px;margin-right:8px;vertical-align:-2px}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}.foot nav a{white-space:nowrap}
+.foot a{display:inline-block;padding:11px 0;margin:-11px 0}
 @media (min-width:720px){:root{--gut:32px}}
 </style>
 </head>
 <body>
+
+<header class="dark">
+  <div class="wrap">
+    <h1>All letters</h1>
+    <p class="lede">A word every morning, from the first.</p>
+  </div>
+</header>
+<img class="dust" src="/images/film/dust-edge.jpg" alt="" width="2400" height="560">
+
 <main>
   <div class="wrap">
-    <p class="kicker">Every morning</p>
-    <h1>All letters</h1>
     <ol data-list>
-      <li><a href="/counsel/keep-crying-out-in-faith">Keep crying out in faith</a><span>6 December 2026</span></li>
-      <li><a href="/counsel/where-is-your-treasure">Where is your treasure?</a><span>5 December 2026</span></li>
-      <li><a href="/counsel/put-your-faith-into-practice">Put your faith into practice</a><span>4 December 2026</span></li>
-      <li><a href="/counsel/can-last-minute-faith-save-you">Can last-minute faith save you?</a><span>3 December 2026</span></li>
-      <li><a href="/counsel/plead-guilty-and-be-set-free">Plead guilty and be set free</a><span>2 December 2026</span></li>
-      <li><a href="/counsel/say-what-the-bible-says-about-you">Say what the Bible says about you</a><span>1 December 2026</span></li>
-      <li><a href="/counsel/wait-for-gods-time">Wait for God’s time</a><span>30 November 2026</span></li>
-      <li><a href="/counsel/your-testimony-is-a-weapon">Your testimony is a weapon</a><span>29 November 2026</span></li>
-      <li><a href="/counsel/visit-jesus-in-his-word">Visit Jesus in His Word</a><span>28 November 2026</span></li>
-      <li><a href="/counsel/let-go-of-offence">Let go of offence</a><span>27 November 2026</span></li>
-      <li><a href="/counsel/remember-your-dream">Remember your dream</a><span>26 November 2026</span></li>
-      <li><a href="/counsel/do-your-words-build-others-up">Do your words build others up?</a><span>25 November 2026</span></li>
-      <li><a href="/counsel/your-past-is-over">Your past is over</a><span>24 November 2026</span></li>
-      <li><a href="/counsel/one-anothers-strength">We are one another’s strength</a><span>23 November 2026</span></li>
-      <li><a href="/counsel/warfare-and-salvation">We cannot separate warfare from salvation</a><span>22 November 2026</span></li>
-      <li><a href="/counsel/value-in-challenges">There is value in challenges</a><span>21 November 2026</span></li>
+      <li><a href="/counsel/keep-crying-out-in-faith">Keep crying out in faith</a><span>6 December</span></li>
+      <li><a href="/counsel/where-is-your-treasure">Where is your treasure?</a><span>5 December</span></li>
+      <li><a href="/counsel/put-your-faith-into-practice">Put your faith into practice</a><span>4 December</span></li>
+      <li><a href="/counsel/can-last-minute-faith-save-you">Can last-minute faith save you?</a><span>3 December</span></li>
+      <li><a href="/counsel/plead-guilty-and-be-set-free">Plead guilty and be set free</a><span>2 December</span></li>
+      <li><a href="/counsel/say-what-the-bible-says-about-you">Say what the Bible says about you</a><span>1 December</span></li>
+      <li><a href="/counsel/wait-for-gods-time">Wait for God’s time</a><span>30 November</span></li>
+      <li><a href="/counsel/your-testimony-is-a-weapon">Your testimony is a weapon</a><span>29 November</span></li>
+      <li><a href="/counsel/visit-jesus-in-his-word">Visit Jesus in His Word</a><span>28 November</span></li>
+      <li><a href="/counsel/let-go-of-offence">Let go of offence</a><span>27 November</span></li>
+      <li><a href="/counsel/remember-your-dream">Remember your dream</a><span>26 November</span></li>
+      <li><a href="/counsel/do-your-words-build-others-up">Do your words build others up?</a><span>25 November</span></li>
+      <li><a href="/counsel/your-past-is-over">Your past is over</a><span>24 November</span></li>
+      <li><a href="/counsel/one-anothers-strength">We are one another’s strength</a><span>23 November</span></li>
+      <li><a href="/counsel/warfare-and-salvation">We cannot separate warfare from salvation</a><span>22 November</span></li>
+      <li><a href="/counsel/value-in-challenges">There is value in challenges</a><span>21 November</span></li>
     </ol>
+  </div>
+  <div class="wrap next">
+    <a class="btn" href="https://whatsapp.com/channel/0029VbCgjedBA1f6YQ0DvB3s" target="_blank" rel="noopener">Get tomorrow&rsquo;s letter on WhatsApp</a>
   </div>
 </main>
 <footer>
-  <div class="wrap foot"><p><a href="/">Brother Jimi</a></p><nav aria-label="More"><a href="/counsel">Today&rsquo;s letter</a><a href="https://wa.me/2349025728164?text=My%20name%20is%20" target="_blank" rel="noopener">Prayer and counselling</a><a href="/privacy">Privacy</a></nav></div>
+  <div class="wrap foot"><p><a class="back" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Brother Jimi</a></p><nav aria-label="More"><a href="/counsel">Today&rsquo;s letter</a><a href="https://wa.me/2349025728164?text=My%20name%20is%20" target="_blank" rel="noopener">Prayer and counselling</a><a href="/privacy">Privacy</a></nav></div>
 </footer>
 <script src="/assets/letters.js"></script>
 <script>
@@ -78,7 +98,7 @@ ol span{display:block;margin-top:4px;font-size:14px;color:var(--dim)}
   var M=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var L=(window.LETTERS||[]).filter(function(l){ return l.date<=t.date; }).reverse();
   ol.innerHTML=''; L.forEach(function(l){ var p=l.date.split('-'), li=document.createElement('li'), a=document.createElement('a'), s=document.createElement('span');
-    a.href='/counsel/'+l.slug; a.textContent=l.title; s.textContent=(+p[2])+' '+M[+p[1]-1]+' '+p[0]; li.appendChild(a); li.appendChild(s); ol.appendChild(li); }); })();
+    a.href='/counsel/'+l.slug; a.textContent=l.title; s.textContent=l.date===t.date?'Today':(+p[2])+' '+M[+p[1]-1]+(p[0]!==t.date.slice(0,4)?' '+p[0]:''); li.appendChild(a); li.appendChild(s); ol.appendChild(li); }); })();
 </script>
 </body>
 </html>
