@@ -37,11 +37,24 @@ a{color:inherit}
 h1{margin:0;font:300 clamp(44px,12.5vw,72px)/1 var(--sans);letter-spacing:-.02em}
 .lede{margin-top:16px;font:400 clamp(19px,5vw,23px)/1.4 var(--sans);letter-spacing:-.01em;color:var(--soft);max-width:20em}
 .dust{display:block;width:100%;max-width:100%;height:clamp(140px,18vw,300px);object-fit:cover;object-position:50% 0;margin-top:-1px;background:var(--night)}
-main .wrap{padding-top:8px;padding-bottom:16px}
-ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:26px}
-ol a{font:400 21px/1.35 "Caslon",Georgia,serif;text-decoration:none}
-ol a:hover{text-decoration:underline;text-underline-offset:4px}
-ol span{display:block;margin-top:4px;font-size:14px;color:var(--dim)}
+main .wrap{padding-top:28px;padding-bottom:16px}
+.needs{border-top:1px solid #ddd4c5}
+.need{border-bottom:1px solid #ddd4c5;scroll-margin-top:24px}
+.need summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px;padding:16px 0;font:400 19px/1.35 var(--sans);color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.need summary::-webkit-details-marker{display:none}
+.need summary::after{content:"";flex:none;width:8px;height:8px;margin-right:6px;border-right:1.5px solid var(--dim);border-bottom:1.5px solid var(--dim);transform:translateY(-3px) rotate(45deg);transition:transform .25s}
+.need[open] summary::after{transform:translateY(2px) rotate(-135deg)}
+.need ul{list-style:none;margin:0;padding:4px 0 30px;display:flex;flex-direction:column;gap:16px}
+.need[open] ul{animation:up .3s ease-out}
+@keyframes up{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.need a{font:400 21px/1.35 "Caslon",Georgia,serif;text-decoration:none}
+.need a:hover{text-decoration:underline;text-underline-offset:4px}
+.today-line{margin:0 0 56px}
+.today-line span{display:block;margin-bottom:6px;font:500 14px/1.4 var(--sans);color:var(--dim)}
+.today-line a{font:400 24px/1.3 "Caslon",Georgia,serif;text-decoration:none}
+.today-line a:hover{text-decoration:underline;text-underline-offset:4px}
+.next{padding-top:72px !important}
+.next{padding-top:12px !important}
 .next{padding-top:64px;padding-bottom:56px}
 .btn{display:flex;align-items:center;justify-content:center;width:100%;height:56px;border-radius:4px;background:transparent;color:var(--ink);border:1.5px solid var(--ink);font:600 16px/1 var(--sans);letter-spacing:.02em;text-decoration:none;transition:background .2s}
 .btn:hover{background:var(--ink);color:var(--bone)}
@@ -67,24 +80,17 @@ ol span{display:block;margin-top:4px;font-size:14px;color:var(--dim)}
 
 <main>
   <div class="wrap">
-    <ol data-list>
-      <li><a href="/counsel/keep-crying-out-in-faith">Keep crying out in faith</a><span>6 December</span></li>
-      <li><a href="/counsel/where-is-your-treasure">Where is your treasure?</a><span>5 December</span></li>
-      <li><a href="/counsel/put-your-faith-into-practice">Put your faith into practice</a><span>4 December</span></li>
-      <li><a href="/counsel/can-last-minute-faith-save-you">Can last-minute faith save you?</a><span>3 December</span></li>
-      <li><a href="/counsel/plead-guilty-and-be-set-free">Plead guilty and be set free</a><span>2 December</span></li>
-      <li><a href="/counsel/say-what-the-bible-says-about-you">Say what the Bible says about you</a><span>1 December</span></li>
-      <li><a href="/counsel/wait-for-gods-time">Wait for God’s time</a><span>30 November</span></li>
-      <li><a href="/counsel/your-testimony-is-a-weapon">Your testimony is a weapon</a><span>29 November</span></li>
-      <li><a href="/counsel/visit-jesus-in-his-word">Visit Jesus in His Word</a><span>28 November</span></li>
-      <li><a href="/counsel/let-go-of-offence">Let go of offence</a><span>27 November</span></li>
-      <li><a href="/counsel/remember-your-dream">Remember your dream</a><span>26 November</span></li>
-      <li><a href="/counsel/do-your-words-build-others-up">Do your words build others up?</a><span>25 November</span></li>
-      <li><a href="/counsel/your-past-is-over">Your past is over</a><span>24 November</span></li>
-      <li><a href="/counsel/one-anothers-strength">We are one another’s strength</a><span>23 November</span></li>
-      <li><a href="/counsel/warfare-and-salvation">We cannot separate warfare from salvation</a><span>22 November</span></li>
-      <li><a href="/counsel/value-in-challenges">There is value in challenges</a><span>21 November</span></li>
-    </ol>
+    <p class="today-line" data-today><span>Today</span><a href="/counsel/is-your-heart-right-with-god">Is your heart right with God?</a></p>
+    <div class="needs" data-needs>
+    <details class="need" name="need" id="when-you-are-afraid"><summary>When you are afraid</summary><ul><li><a href="/counsel/is-your-heart-right-with-god">Is your heart right with God?</a></li></ul></details>
+    <details class="need" name="need" id="when-life-is-hard"><summary>When life is hard</summary><ul><li><a href="/counsel/say-what-the-bible-says-about-you">Say what the Bible says about you</a></li><li><a href="/counsel/remember-your-dream">Remember your dream</a></li><li><a href="/counsel/warfare-and-salvation">We cannot separate warfare from salvation</a></li><li><a href="/counsel/value-in-challenges">There is value in challenges</a></li></ul></details>
+    <details class="need" name="need" id="when-god-seems-silent"><summary>When God seems silent</summary><ul><li><a href="/counsel/keep-crying-out-in-faith">Keep crying out in faith</a></li><li><a href="/counsel/wait-for-gods-time">Wait for God’s time</a></li></ul></details>
+    <details class="need" name="need" id="when-you-cant-let-go-of-the-past"><summary>When you can’t let go of the past</summary><ul><li><a href="/counsel/plead-guilty-and-be-set-free">Plead guilty and be set free</a></li><li><a href="/counsel/your-past-is-over">Your past is over</a></li></ul></details>
+    <details class="need" name="need" id="when-someone-has-hurt-you"><summary>When someone has hurt you</summary><ul><li><a href="/counsel/let-go-of-offence">Let go of offence</a></li><li><a href="/counsel/do-your-words-build-others-up">Do your words build others up?</a></li><li><a href="/counsel/one-anothers-strength">We are one another’s strength</a></li></ul></details>
+    <details class="need" name="need" id="when-you-feel-far-from-god"><summary>When you feel far from God</summary><ul><li><a href="/counsel/can-last-minute-faith-save-you">Can last-minute faith save you?</a></li><li><a href="/counsel/visit-jesus-in-his-word">Visit Jesus in His Word</a></li></ul></details>
+    <details class="need" name="need" id="when-you-need-a-miracle"><summary>When you need a miracle</summary><ul><li><a href="/counsel/your-testimony-is-a-weapon">Your testimony is a weapon</a></li></ul></details>
+    <details class="need" name="need" id="on-ordinary-days"><summary>On ordinary days</summary><ul><li><a href="/counsel/where-is-your-treasure">Where is your treasure?</a></li><li><a href="/counsel/put-your-faith-into-practice">Put your faith into practice</a></li></ul></details>
+    </div>
   </div>
   <div class="wrap next">
     <a class="btn" href="https://whatsapp.com/channel/0029VbCgjedBA1f6YQ0DvB3s" target="_blank" rel="noopener">Get tomorrow&rsquo;s letter on WhatsApp</a>
@@ -99,12 +105,26 @@ ol span{display:block;margin-top:4px;font-size:14px;color:var(--dim)}
 (function(){ var nx=document.querySelector('[data-next]'), ev=window.NEXT_ENCOUNTER;
   if(nx&&ev&&ev.href) nx.href=ev.href;
   if(nx&&ev&&ev.label&&!(ev.until&&new Date().toISOString().slice(0,10)>ev.until)) nx.textContent=ev.label; })();
-/* Newest first, and never a letter before its morning */
-(function(){ var t=window.todaysLetter&&window.todaysLetter(), ol=document.querySelector('[data-list]'); if(!t||!ol) return;
-  var M=['January','February','March','April','May','June','July','August','September','October','November','December'];
-  var L=(window.LETTERS||[]).filter(function(l){ return l.date<=t.date; }).reverse();
-  ol.innerHTML=''; L.forEach(function(l){ var p=l.date.split('-'), li=document.createElement('li'), a=document.createElement('a'), s=document.createElement('span');
-    a.href='/counsel/'+l.slug; a.textContent=l.title; s.textContent=l.date===t.date?'Today':(+p[2])+' '+M[+p[1]-1]+(p[0]!==t.date.slice(0,4)?' '+p[0]:''); li.appendChild(a); li.appendChild(s); ol.appendChild(li); }); })();
+/* Only the needs show. A tap opens that need's letters, newest first, and closes any other.
+   Each letter sits once, never before its morning. Each need has its own link, which opens it: #when-you-are-afraid */
+(function(){ var t=window.todaysLetter&&window.todaysLetter(), box=document.querySelector('[data-needs]'); if(!t||!box||!window.NEEDS) return;
+  var live={}; (window.LETTERS||[]).forEach(function(l){ if(l.date<=t.date) live[l.slug]=l; });
+  var key=function(n){ return n.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); };
+  /* Today's letter, one line above the needs. Hidden for someone who has just come from it. */
+  var tl=document.querySelector('[data-today]');
+  if(tl){ var ta=tl.querySelector('a'); ta.href='/counsel/'+t.slug; ta.textContent=t.title;
+    var from=''; try{ var u=new URL(document.referrer); if(u.host===location.host) from=u.pathname.replace(/\.html$/,'').replace(/\/$/,''); }catch(e){}
+    if(from==='/counsel/'+t.slug) tl.hidden=true; }
+  box.innerHTML='';
+  window.NEEDS.forEach(function(n){ var ls=n.slugs.filter(function(s){ return live[s]; }).sort(function(a,b){ return live[a].date<live[b].date?1:-1; }); if(!ls.length) return;
+    var d=document.createElement('details'), sm=document.createElement('summary'), ul=document.createElement('ul'); d.className='need'; d.id=key(n.name); sm.textContent=n.name; d.appendChild(sm); d.appendChild(ul);
+    ls.forEach(function(s){ var li=document.createElement('li'), a=document.createElement('a'); a.href='/counsel/'+s; a.textContent=live[s].title; li.appendChild(a);
+      ul.appendChild(li); });
+    d.addEventListener('toggle',function(){ if(!d.open) return; box.querySelectorAll('details[open]').forEach(function(o){ if(o!==d) o.open=false; });
+      history.replaceState(null,'','#'+d.id); });
+    box.appendChild(d); });
+  function fromHash(){ var go=location.hash&&document.getElementById(location.hash.slice(1)); if(go&&go.tagName==='DETAILS'){ go.open=true; go.scrollIntoView(); } }
+  fromHash(); window.addEventListener('hashchange',fromHash); })();
 </script>
 </body>
 </html>

@@ -38,3 +38,16 @@ window.todaysLetter = function(){
 /* The coming city encounter, linked in every letter's footer. Change this one line for the next city.
    After the "until" date the link reads "City Encounters" and still opens the city page. */
 window.NEXT_ENCOUNTER = { label: "Accra, 11 December", href: "/accra", until: "2026-12-11" };
+
+/* The needs on the All letters page, in order. Each letter sits under the one need it speaks to most.
+   A new letter is added under its need when its week is built; a new need is added here if none fits. */
+window.NEEDS = [
+  { name: "When you are afraid", slugs: ["overcome-your-fear", "who-is-sailing-your-boat", "is-your-heart-right-with-god"] },
+  { name: "When life is hard", slugs: ["value-in-challenges", "remember-your-dream", "say-what-the-bible-says-about-you", "warfare-and-salvation"] },
+  { name: "When God seems silent", slugs: ["keep-crying-out-in-faith", "wait-for-gods-time"] },
+  { name: "When you can’t let go of the past", slugs: ["your-past-is-over", "plead-guilty-and-be-set-free"] },
+  { name: "When someone has hurt you", slugs: ["let-go-of-offence", "do-your-words-build-others-up", "one-anothers-strength"] },
+  { name: "When you feel far from God", slugs: ["visit-jesus-in-his-word", "can-last-minute-faith-save-you", "dont-use-jesus-name-as-a-spell", "let-your-words-be-few", "the-whole-counsel-of-god"] },
+  { name: "When you need a miracle", slugs: ["accept-your-miracle-by-faith", "the-best-place-you-can-ever-be", "your-testimony-is-a-weapon"] },
+  { name: "On ordinary days", slugs: ["put-your-faith-into-practice", "where-is-your-treasure"] }
+];
