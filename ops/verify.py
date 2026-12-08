@@ -51,6 +51,13 @@ FILES = [
     "social/2026-12/2026-12-14-1.jpg", "social/2026-12/2026-12-14-2-ig.jpg", "social/2026-12/2026-12-14-2.jpg",
     "social/2026-12/2026-12-15-1.jpg", "social/2026-12/2026-12-15-2-ig.jpg", "social/2026-12/2026-12-15-2.jpg",
     "social/2026-12/2026-12-16-1.jpg", "social/2026-12/2026-12-16-2-ig.jpg", "social/2026-12/2026-12-16-2.jpg",
+    "social/2026-12/2026-12-10-ig.mp4", "social/2026-12/2026-12-10.mp4",
+    "social/2026-12/2026-12-11-ig.mp4", "social/2026-12/2026-12-11.mp4",
+    "social/2026-12/2026-12-12-ig.mp4", "social/2026-12/2026-12-12.mp4",
+    "social/2026-12/2026-12-13-ig.mp4", "social/2026-12/2026-12-13.mp4",
+    "social/2026-12/2026-12-14-ig.mp4", "social/2026-12/2026-12-14.mp4",
+    "social/2026-12/2026-12-15-ig.mp4", "social/2026-12/2026-12-15.mp4",
+    "social/2026-12/2026-12-16-ig.mp4", "social/2026-12/2026-12-16.mp4",
     "index.html", "accra.html", "counsel.html", "counsel/letters.html", "counsel/value-in-challenges.html", "counsel/warfare-and-salvation.html", "counsel/one-anothers-strength.html", "counsel/your-past-is-over.html", "counsel/do-your-words-build-others-up.html", "counsel/remember-your-dream.html", "counsel/let-go-of-offence.html", "counsel/visit-jesus-in-his-word.html", "counsel/your-testimony-is-a-weapon.html", "counsel/wait-for-gods-time.html", "counsel/can-last-minute-faith-save-you.html", "counsel/is-your-heart-right-with-god.html", "counsel/keep-crying-out-in-faith.html", "counsel/plead-guilty-and-be-set-free.html", "counsel/put-your-faith-into-practice.html", "counsel/say-what-the-bible-says-about-you.html", "counsel/where-is-your-treasure.html", "counsel/dont-use-jesus-name-as-a-spell.html", "counsel/the-best-place-you-can-ever-be.html", "counsel/who-is-sailing-your-boat.html", "counsel/accept-your-miracle-by-faith.html", "counsel/let-your-words-be-few.html", "counsel/the-whole-counsel-of-god.html", "counsel/overcome-your-fear.html", "privacy.html", "partner.html", "404.html", "robots.txt",
     "video/hero-loop.mp4", "video/brother-jimi-trailer.mp4",
 ]
