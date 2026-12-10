@@ -50,6 +50,10 @@ main .wrap{padding-top:28px;padding-bottom:16px}
 .need a{font:400 21px/1.35 "Caslon",Georgia,serif;text-decoration:none}
 .need a:hover{text-decoration:underline;text-underline-offset:4px}
 .today-line{margin:0 0 56px}
+.today-line.end{margin:40px 0 24px}
+.today-line.end a{text-wrap:balance}
+main>.wrap:first-child{padding-top:8px}
+.need summary{font-size:clamp(16px,5vw,19px)}
 .today-line span{display:block;margin-bottom:6px;font:500 14px/1.4 var(--sans);color:var(--dim)}
 .today-line a{font:400 24px/1.3 "Caslon",Georgia,serif;text-decoration:none}
 .today-line a:hover{text-decoration:underline;text-underline-offset:4px}
@@ -80,7 +84,6 @@ main .wrap{padding-top:28px;padding-bottom:16px}
 
 <main>
   <div class="wrap">
-    <p class="today-line" data-today><span>Today</span><a href="/counsel/is-your-heart-right-with-god">Is your heart right with God?</a></p>
     <div class="needs" data-needs>
     <details class="need" name="need" id="when-you-are-afraid"><summary>When you are afraid</summary><ul><li><a href="/counsel/is-your-heart-right-with-god">Is your heart right with God?</a></li></ul></details>
     <details class="need" name="need" id="when-life-is-hard"><summary>When life is hard</summary><ul><li><a href="/counsel/say-what-the-bible-says-about-you">Say what the Bible says about you</a></li><li><a href="/counsel/remember-your-dream">Remember your dream</a></li><li><a href="/counsel/warfare-and-salvation">We cannot separate warfare from salvation</a></li><li><a href="/counsel/value-in-challenges">There is value in challenges</a></li></ul></details>
@@ -93,6 +96,7 @@ main .wrap{padding-top:28px;padding-bottom:16px}
     </div>
   </div>
   <div class="wrap next">
+    <p class="today-line end" data-today><span>Today</span><a href="/counsel/is-your-heart-right-with-god">Is your heart right with God?</a></p>
     <a class="btn" href="https://whatsapp.com/channel/0029VbCgjedBA1f6YQ0DvB3s" target="_blank" rel="noopener">Get tomorrow&rsquo;s letter on WhatsApp</a>
   </div>
 </main>
@@ -110,7 +114,7 @@ main .wrap{padding-top:28px;padding-bottom:16px}
 (function(){ var t=window.todaysLetter&&window.todaysLetter(), box=document.querySelector('[data-needs]'); if(!t||!box||!window.NEEDS) return;
   var live={}; (window.LETTERS||[]).forEach(function(l){ if(l.date<=t.date) live[l.slug]=l; });
   var key=function(n){ return n.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); };
-  /* Today's letter, one line above the needs. Hidden for someone who has just come from it. */
+  /* Today's letter, after the needs and just above tomorrow's: past, today, tomorrow. Hidden for someone who has just come from it. */
   var tl=document.querySelector('[data-today]');
   if(tl){ var ta=tl.querySelector('a'); ta.href='/counsel/'+t.slug; ta.textContent=t.title;
     var from=''; try{ var u=new URL(document.referrer); if(u.host===location.host) from=u.pathname.replace(/\.html$/,'').replace(/\/$/,''); }catch(e){}
