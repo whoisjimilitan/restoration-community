@@ -23,7 +23,7 @@ window.LETTERS = [
   { date: "2026-12-08", slug: "dont-use-jesus-name-as-a-spell", title: "Don’t use Jesus’ name as a spell" },
   { date: "2026-12-09", slug: "the-best-place-you-can-ever-be", title: "The best place you can ever be" },
   { date: "2026-12-10", slug: "who-is-sailing-your-boat", title: "Who is sailing your boat?" },
-  { date: "2026-12-11", slug: "accept-your-miracle-by-faith", title: "Don’t stop at the miracle" },
+  { date: "2026-12-11", slug: "dont-stop-at-the-miracle", title: "Don’t stop at the miracle" },
   { date: "2026-12-12", slug: "let-your-words-be-few", title: "Let your words be few" },
   { date: "2026-12-13", slug: "the-whole-counsel-of-god", title: "Do you want the whole counsel of God?" },
   { date: "2026-12-14", slug: "overcome-your-fear", title: "Overcome your fear" }
@@ -48,6 +48,6 @@ window.NEEDS = [
   { name: "When you can’t let go of the past", slugs: ["your-past-is-over", "plead-guilty-and-be-set-free"] },
   { name: "When someone has hurt you", slugs: ["let-go-of-offence", "do-your-words-build-others-up", "one-anothers-strength"] },
   { name: "When you feel far from God", slugs: ["visit-jesus-in-his-word", "can-last-minute-faith-save-you", "dont-use-jesus-name-as-a-spell", "let-your-words-be-few", "the-whole-counsel-of-god"] },
-  { name: "When you need a miracle", slugs: ["accept-your-miracle-by-faith", "the-best-place-you-can-ever-be", "your-testimony-is-a-weapon"] },
+  { name: "When you need a miracle", slugs: ["dont-stop-at-the-miracle", "the-best-place-you-can-ever-be", "your-testimony-is-a-weapon"] },
   { name: "On ordinary days", slugs: ["put-your-faith-into-practice", "where-is-your-treasure"] }
 ];
