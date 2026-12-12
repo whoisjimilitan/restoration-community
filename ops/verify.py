@@ -91,7 +91,7 @@ FILES = [
     "social/2026-12/2026-12-16-v3-ig.mp4", "social/2026-12/2026-12-16-v3.mp4",
     "social/2026-12/2026-12-20-v3-ig.mp4", "social/2026-12/2026-12-20-v3.mp4",
     "social/2026-12/img/2026-12-11-1.jpg", "social/2026-12/img/2026-12-11-2.jpg",
-    "social/2026-12/img/2026-12-12-1.jpg", "social/2026-12/img/2026-12-12-2.jpg",
+    "social/2026-12/img/2026-12-12-1.jpg", "social/2026-12/img/2026-12-12-2.jpg", "social/2026-12/img/2026-12-12-1b.jpg", "social/2026-12/img/2026-12-12-2b.jpg",
     "social/2026-12/img/2026-12-13-1.jpg", "social/2026-12/img/2026-12-13-2.jpg",
     "social/2026-12/img/2026-12-14-1.jpg", "social/2026-12/img/2026-12-14-2.jpg",
     "social/2026-12/img/2026-12-15-1.jpg", "social/2026-12/img/2026-12-15-2.jpg",
