@@ -25,7 +25,7 @@ window.LETTERS = [
   { date: "2026-12-10", slug: "who-is-sailing-your-boat", title: "Who is sailing your boat?" },
   { date: "2026-12-11", slug: "dont-stop-at-the-miracle", title: "Don’t stop at the miracle" },
   { date: "2026-12-12", slug: "let-your-words-be-few", title: "Let your words be few" },
-  { date: "2026-12-13", slug: "the-whole-counsel-of-god", title: "Do you want the whole counsel of God?" },
+  { date: "2026-12-13", slug: "whole-counsel-or-bits-and-pieces", title: "Whole counsel or bits and pieces?" },
   { date: "2026-12-14", slug: "overcome-your-fear", title: "Overcome your fear" }
 ];
 /* Today's letter: the latest one whose date has arrived (5 a.m. Accra time = 05:00 UTC). */
@@ -47,7 +47,7 @@ window.NEEDS = [
   { name: "When God seems silent", slugs: ["keep-crying-out-in-faith", "wait-for-gods-time"] },
   { name: "When you can’t let go of the past", slugs: ["your-past-is-over", "plead-guilty-and-be-set-free"] },
   { name: "When someone has hurt you", slugs: ["let-go-of-offence", "do-your-words-build-others-up", "one-anothers-strength"] },
-  { name: "When you feel far from God", slugs: ["visit-jesus-in-his-word", "can-last-minute-faith-save-you", "dont-use-jesus-name-as-a-spell", "let-your-words-be-few", "the-whole-counsel-of-god"] },
+  { name: "When you feel far from God", slugs: ["visit-jesus-in-his-word", "can-last-minute-faith-save-you", "dont-use-jesus-name-as-a-spell", "let-your-words-be-few", "whole-counsel-or-bits-and-pieces"] },
   { name: "When you need a miracle", slugs: ["dont-stop-at-the-miracle", "the-best-place-you-can-ever-be", "your-testimony-is-a-weapon"] },
   { name: "On ordinary days", slugs: ["put-your-faith-into-practice", "where-is-your-treasure"] }
 ];
