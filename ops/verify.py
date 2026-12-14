@@ -18,7 +18,7 @@ FILES = [
     "assets/fonts/albert-sans-latin-wght-normal.woff2", "assets/fonts/libre-caslon-text-latin-400-italic.woff2", "assets/fonts/libre-caslon-text-latin-400-normal.woff2",
     "images/favicon.png", "images/apple-touch-icon.png",
     "favicon.ico",
-    "images/film/dust-edge.jpg", "images/film/jimi-face.jpg", "images/film/key-art-760.jpg", "images/film/key-art-1200.jpg", "images/film/og-2.jpg", "images/film/og-accra-2.jpg", "images/film/og-partner.jpg", "images/film/trailer-poster.jpg",
+    "images/film/dust-edge.jpg", "images/film/jimi-face.jpg", "images/film/key-art-760.jpg", "images/film/key-art-1200.jpg", "images/film/key-art-760-2.jpg", "images/film/key-art-1200-2.jpg", "images/film/og-2.jpg", "images/film/og-3.jpg", "images/film/og-accra-2.jpg", "images/film/og-partner.jpg", "images/film/trailer-poster.jpg",
     "images/counsel/counsel-og.jpg", "images/counsel/value-in-challenges-og.jpg", "images/counsel/value-in-challenges-post.jpg", "images/counsel/value-in-challenges-status.jpg",
     "images/counsel/warfare-and-salvation-og.jpg", "images/counsel/warfare-and-salvation-post.jpg", "images/counsel/warfare-and-salvation-status.jpg",
     "images/counsel/one-anothers-strength-og.jpg", "images/counsel/one-anothers-strength-post.jpg", "images/counsel/one-anothers-strength-status.jpg",
@@ -108,7 +108,7 @@ FILES = [
     "social/2026-12/img/2026-12-25-1.jpg", "social/2026-12/img/2026-12-25-2.jpg",
     "social/2026-12/img/end-ig.jpg", "social/2026-12/img/end.jpg",
     "index.html", "accra.html", "counsel.html", "counsel/letters.html", "counsel/value-in-challenges.html", "counsel/warfare-and-salvation.html", "counsel/one-anothers-strength.html", "counsel/your-past-is-over.html", "counsel/do-your-words-build-others-up.html", "counsel/remember-your-dream.html", "counsel/let-go-of-offence.html", "counsel/visit-jesus-in-his-word.html", "counsel/your-testimony-is-a-weapon.html", "counsel/wait-for-gods-time.html", "counsel/can-last-minute-faith-save-you.html", "counsel/is-your-heart-right-with-god.html", "counsel/keep-crying-out-in-faith.html", "counsel/plead-guilty-and-be-set-free.html", "counsel/put-your-faith-into-practice.html", "counsel/say-what-the-bible-says-about-you.html", "counsel/where-is-your-treasure.html", "counsel/dont-use-jesus-name-as-a-spell.html", "counsel/the-best-place-you-can-ever-be.html", "counsel/who-is-sailing-your-boat.html", "counsel/accept-your-miracle-by-faith.html", "counsel/dont-stop-at-the-miracle.html", "counsel/let-your-words-be-few.html", "counsel/the-whole-counsel-of-god.html", "counsel/whole-counsel-or-bits-and-pieces.html", "counsel/overcome-your-fear.html", "privacy.html", "give.html", "404.html", "robots.txt", "_redirects",
-    "video/hero-loop.mp4", "video/brother-jimi-trailer.mp4",
+    "video/hero-loop.mp4", "video/hero-loop-2.mp4", "video/brother-jimi-trailer.mp4",
 ]
 SLOT = re.compile(r'<(\w+)([^>]*?)\sdata-slot="(\w+)"([^>]*)>(.*?)</\1>', re.S)
 
