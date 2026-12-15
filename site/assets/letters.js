@@ -27,7 +27,24 @@ window.LETTERS = [
   { date: "2026-12-12", slug: "let-your-words-be-few", title: "Let your words be few" },
   { date: "2026-12-13", slug: "whole-counsel-or-bits-and-pieces", title: "Whole counsel or bits and pieces?" },
   { date: "2026-12-14", slug: "overcome-your-fear", title: "Overcome your fear" },
-  { date: "2026-12-15", slug: "the-sermon-of-your-life", title: "The sermon of your life" }
+  { date: "2026-12-15", slug: "the-sermon-of-your-life", title: "The sermon of your life" },
+  { date: "2026-12-16", slug: "the-most-precious-gift", title: "The most precious gift" },
+  { date: "2026-12-17", slug: "the-person-god-created-you-to-be", title: "The person God created you to be" },
+  { date: "2026-12-18", slug: "relationships-approved-by-god", title: "Relationships approved by God" },
+  { date: "2026-12-19", slug: "by-gods-grace", title: "By God’s grace" },
+  { date: "2026-12-20", slug: "courage-to-commit", title: "Courage to commit" },
+  { date: "2026-12-21", slug: "choose-the-bright-colour-of-praise", title: "Choose the bright colour of praise" },
+  { date: "2026-12-22", slug: "i-love-you-jesus", title: "I love You, Jesus" },
+  { date: "2026-12-23", slug: "we-need-one-another", title: "We need one another" },
+  { date: "2026-12-24", slug: "his-mission-should-be-your-mission", title: "His mission should be your mission" },
+  { date: "2026-12-25", slug: "our-new-hope", title: "Our new hope" },
+  { date: "2026-12-26", slug: "there-is-hope-for-you", title: "There is hope for you" },
+  { date: "2026-12-27", slug: "nothing-happens-for-nothing", title: "Nothing happens for nothing" },
+  { date: "2026-12-28", slug: "love-god-above-all", title: "Love God above all" },
+  { date: "2026-12-29", slug: "walk-out-of-darkness", title: "Walk out of darkness" },
+  { date: "2026-12-30", slug: "look-forward-to-jesus", title: "Look forward to Jesus" },
+  { date: "2026-12-31", slug: "what-does-jesus-see-in-you", title: "What does Jesus see in you?" },
+  { date: "2027-01-01", slug: "leave-your-next-to-god", title: "Leave your next to God" }
 ];
 /* Today's letter: the latest one whose date has arrived (5 a.m. Accra time = 05:00 UTC). */
 window.todaysLetter = function(){
@@ -43,12 +60,12 @@ window.NEXT_ENCOUNTER = { label: "Accra, 11 December", href: "/accra", until: "2
 /* The needs on the All letters page, in order. Each letter sits under the one need it speaks to most.
    A new letter is added under its need when its week is built; a new need is added here if none fits. */
 window.NEEDS = [
-  { name: "When you are afraid", slugs: ["overcome-your-fear", "who-is-sailing-your-boat", "is-your-heart-right-with-god"] },
-  { name: "When life is hard", slugs: ["value-in-challenges", "remember-your-dream", "say-what-the-bible-says-about-you", "warfare-and-salvation"] },
-  { name: "When God seems silent", slugs: ["keep-crying-out-in-faith", "wait-for-gods-time"] },
-  { name: "When you can’t let go of the past", slugs: ["your-past-is-over", "plead-guilty-and-be-set-free"] },
-  { name: "When someone has hurt you", slugs: ["let-go-of-offence", "do-your-words-build-others-up", "one-anothers-strength"] },
-  { name: "When you feel far from God", slugs: ["visit-jesus-in-his-word", "can-last-minute-faith-save-you", "dont-use-jesus-name-as-a-spell", "let-your-words-be-few", "whole-counsel-or-bits-and-pieces"] },
+  { name: "When you are afraid", slugs: ["leave-your-next-to-god", "overcome-your-fear", "who-is-sailing-your-boat", "is-your-heart-right-with-god"] },
+  { name: "When life is hard", slugs: ["walk-out-of-darkness", "there-is-hope-for-you", "choose-the-bright-colour-of-praise", "the-person-god-created-you-to-be", "value-in-challenges", "remember-your-dream", "say-what-the-bible-says-about-you", "warfare-and-salvation"] },
+  { name: "When God seems silent", slugs: ["nothing-happens-for-nothing", "keep-crying-out-in-faith", "wait-for-gods-time"] },
+  { name: "When you can’t let go of the past", slugs: ["look-forward-to-jesus", "your-past-is-over", "plead-guilty-and-be-set-free"] },
+  { name: "When someone has hurt you", slugs: ["relationships-approved-by-god", "let-go-of-offence", "do-your-words-build-others-up", "one-anothers-strength"] },
+  { name: "When you feel far from God", slugs: ["love-god-above-all", "our-new-hope", "i-love-you-jesus", "courage-to-commit", "the-most-precious-gift", "visit-jesus-in-his-word", "can-last-minute-faith-save-you", "dont-use-jesus-name-as-a-spell", "let-your-words-be-few", "whole-counsel-or-bits-and-pieces"] },
   { name: "When you need a miracle", slugs: ["dont-stop-at-the-miracle", "the-best-place-you-can-ever-be", "your-testimony-is-a-weapon"] },
-  { name: "On ordinary days", slugs: ["the-sermon-of-your-life", "put-your-faith-into-practice", "where-is-your-treasure"] }
+  { name: "On ordinary days", slugs: ["what-does-jesus-see-in-you", "his-mission-should-be-your-mission", "we-need-one-another", "by-gods-grace", "the-sermon-of-your-life", "put-your-faith-into-practice", "where-is-your-treasure"] }
 ];
