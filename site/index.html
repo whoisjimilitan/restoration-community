@@ -11,8 +11,8 @@
 <meta property="og:description" content="A documentary. &ldquo;I just want you to be the child that God said you would be.&rdquo;">
 <meta property="og:url" content="https://brotherjimi.com/">
 <link rel="canonical" href="https://brotherjimi.com/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://brotherjimi.com/#site", "url": "https://brotherjimi.com/", "name": "Brother Jimi", "publisher": {"@id": "https://brotherjimi.com/#jimi"}}, {"@type": "Person", "@id": "https://brotherjimi.com/#jimi", "name": "Brother Jimi", "url": "https://brotherjimi.com/", "image": "https://brotherjimi.com/images/film/key-art-1200-4.jpg", "description": "Jesus Christ found him, made him new, and sent him. He goes from city to city so others can encounter Jesus Christ too.", "sameAs": ["https://www.youtube.com/@brotherjimi", "https://whatsapp.com/channel/0029VbCgjedBA1f6YQ0DvB3s"]}]}</script>
-<meta property="og:image" content="https://brotherjimi.com/images/film/og-5.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://brotherjimi.com/#site", "url": "https://brotherjimi.com/", "name": "Brother Jimi", "publisher": {"@id": "https://brotherjimi.com/#jimi"}}, {"@type": "Person", "@id": "https://brotherjimi.com/#jimi", "name": "Brother Jimi", "url": "https://brotherjimi.com/", "image": "https://brotherjimi.com/images/film/og-7.jpg", "description": "Jesus Christ found him, made him new, and sent him. He goes from city to city so others can encounter Jesus Christ too.", "sameAs": ["https://www.youtube.com/@brotherjimi", "https://whatsapp.com/channel/0029VbCgjedBA1f6YQ0DvB3s"]}]}</script>
+<meta property="og:image" content="https://brotherjimi.com/images/film/og-7.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,8 +20,6 @@
 <link rel="icon" href="/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/images/film/key-art-760-4.jpg" as="image" media="(max-width: 899px)">
-<link rel="preload" href="/images/film/hero-wide-2.jpg" as="image" media="(min-width: 900px)">
 <style>
 @font-face{font-family:"Albert Sans";src:url(/assets/fonts/albert-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Libre Caslon Text";src:url(/assets/fonts/libre-caslon-text-latin-400-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
@@ -157,19 +155,27 @@ footer nav a:hover{color:var(--bone)}
   footer nav{margin-top:0}
 }
 @media (prefers-reduced-motion:reduce){.art img{animation:none}*{transition:none!important}}
+
+/* Opening: the real room, presented as an archive photograph beside the words (v111) */
+.title{min-height:auto;justify-content:flex-start;padding-top:calc(64px + env(safe-area-inset-top))}
+.copy{padding-bottom:40px}
+.archive{order:-1;margin:0 var(--gut) 30px}
+.mat{border:1px solid rgba(236,229,216,.2);padding:clamp(8px,1.1vw,14px);background:var(--ink-2)}
+.mat img{display:block;width:100%;height:auto}
+.archive figcaption{font:400 14px/1.55 var(--sans);color:var(--dim);margin-top:14px;max-width:46ch}
+@media (min-width:900px){
+  .title{min-height:100svh;display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);align-items:center;gap:60px;padding:72px var(--gut);justify-content:normal}
+  .copy{padding:0}
+  .archive{order:0;margin:0}
+  .title h1{font-size:clamp(40px,3.9vw,60px)}
+}
 </style>
 </head>
 <body>
 
 <main>
   <section class="title" aria-labelledby="film-title">
-    <div class="art">
-      <picture>
-        <source media="(min-width:900px)" srcset="/images/film/hero-wide-2.jpg">
-        <img src="/images/film/key-art-760-4.jpg" alt="Brother Jimi stands in white, in the light. Behind him, a dark figure of himself falls away into dust." width="760" height="1140" fetchpriority="high">
-      </picture>
-      <video data-loop muted loop playsinline preload="none" aria-hidden="true"></video>
-    </div>
+
 
     <div class="copy">
       <p class="kicker">A documentary</p>
@@ -184,6 +190,10 @@ footer nav a:hover{color:var(--bone)}
       </div>
       <p class="copied" data-copied aria-live="polite"></p>
     </div>
+    <figure class="archive">
+      <div class="mat"><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 54vw, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066" fetchpriority="high"></div>
+      <figcaption>My Toronto apartment, where I encountered Jesus Christ in 2015.</figcaption>
+    </figure>
   </section>
 
   <section class="story" aria-label="The film">
@@ -221,7 +231,7 @@ footer nav a:hover{color:var(--bone)}
 </footer>
 
 <div class="player" role="dialog" aria-modal="true" aria-label="Brother Jimi, trailer" data-player hidden>
-  <video playsinline controls preload="none" poster="/images/film/trailer-poster.jpg">
+  <video playsinline controls preload="none" poster="/images/film/trailer-poster-2.jpg">
     <source src="/video/brother-jimi-trailer.mp4" type="video/mp4">
   </video>
   <button class="close" type="button" data-close aria-label="Close trailer">
@@ -229,17 +239,6 @@ footer nav a:hover{color:var(--bone)}
   </button>
 </div>
 
-<script>
-(function(){
-  var v=document.querySelector('[data-loop]'); if(!v) return;
-  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,
-      save=navigator.connection&&navigator.connection.saveData;
-  if(reduce||save) return;
-  v.src=(window.matchMedia&&matchMedia('(min-width:900px)').matches)?'/video/hero-loop-wide-2.mp4':'/video/hero-loop-4.mp4';
-  v.addEventListener('playing',function(){ v.classList.add('on'); },{once:true});
-  var p=v.play(); if(p&&p.catch) p.catch(function(){});
-})();
-</script>
 <script src="/assets/cities.js"></script>
 <script src="/assets/letters.js"></script>
 <script>
