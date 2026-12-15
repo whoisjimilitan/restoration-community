@@ -26,7 +26,8 @@ window.LETTERS = [
   { date: "2026-12-11", slug: "dont-stop-at-the-miracle", title: "Don’t stop at the miracle" },
   { date: "2026-12-12", slug: "let-your-words-be-few", title: "Let your words be few" },
   { date: "2026-12-13", slug: "whole-counsel-or-bits-and-pieces", title: "Whole counsel or bits and pieces?" },
-  { date: "2026-12-14", slug: "overcome-your-fear", title: "Overcome your fear" }
+  { date: "2026-12-14", slug: "overcome-your-fear", title: "Overcome your fear" },
+  { date: "2026-12-15", slug: "the-sermon-of-your-life", title: "The sermon of your life" }
 ];
 /* Today's letter: the latest one whose date has arrived (5 a.m. Accra time = 05:00 UTC). */
 window.todaysLetter = function(){
@@ -49,5 +50,5 @@ window.NEEDS = [
   { name: "When someone has hurt you", slugs: ["let-go-of-offence", "do-your-words-build-others-up", "one-anothers-strength"] },
   { name: "When you feel far from God", slugs: ["visit-jesus-in-his-word", "can-last-minute-faith-save-you", "dont-use-jesus-name-as-a-spell", "let-your-words-be-few", "whole-counsel-or-bits-and-pieces"] },
   { name: "When you need a miracle", slugs: ["dont-stop-at-the-miracle", "the-best-place-you-can-ever-be", "your-testimony-is-a-weapon"] },
-  { name: "On ordinary days", slugs: ["put-your-faith-into-practice", "where-is-your-treasure"] }
+  { name: "On ordinary days", slugs: ["the-sermon-of-your-life", "put-your-faith-into-practice", "where-is-your-treasure"] }
 ];
