@@ -30,6 +30,7 @@
   "images/film/room-2015-1600.jpg": "b8acdc82bf7ee547bf9e54cba472bba6bce93e7398038f3d0422828621ffa1f5",
   "images/film/trailer-poster.jpg": "baaed7c4271a2eb6af1d8047146496eed59b048324f8a854407b749eb97d4a2f",
   "images/film/trailer-poster-2.jpg": "2a8b8b4724e1115173b67f43bbb5805fa53de81fcd981de111d01bb7d2535cc4",
+  "images/film/trailer-poster-3.jpg": "b4b9032b09ba176f83ee8d953c0acd00771ee59ce358b8f06509adf4106623f5",
   "images/counsel/counsel-og.jpg": "6cb9d13f007b7035d3e06d9f5a83c95ed4d373131616810ac927b25e32849d82",
   "images/counsel/value-in-challenges-og.jpg": "ec350133d57f441383b38604619b6a97d93e253dbaa526f234dfc104cda2e386",
   "images/counsel/value-in-challenges-post.jpg": "86a553c63a069531d19bb1cf5ec6bb2c2f93ce75a6fe903f8ab751c263b34cf5",
@@ -303,7 +304,7 @@
   "social/2026-12/img/2026-12-14-counsel-3.jpg": "a362b4ed662bb4c401bd8ce92d16ff31697caa969f9f035415cb1daaeb9c7896",
   "social/2026-12/img/end-ig.jpg": "cda497670d8983b59fef1f1415276c1475ceed7854ea1fd772059dd7125af33f",
   "social/2026-12/img/end.jpg": "c97d3185fd8d0316d07a53a385dcab1763c503d6fa0a0505e18b853228e5c581",
-  "index.html": "838ec7c5078c3d6bd5d3d640a4f7fafef83692cf1b7111d995e244f79320e208",
+  "index.html": "dd60ee64b7aced33f33a047235210ea5142e1f1da1d1b8b4d7473d702d7ce0de",
   "accra.html": "44b61e0f0759257ab94b6bfb61a9284921f326f56b14298f30c1dd8cc63b827a",
   "counsel.html": "b376b1156c9bfa2f74388aaa3cc0aaf2cd07ecd8728d566d1083a8081707526c",
   "counsel/letters.html": "f46a2ba5e808106fbc575b328d7fc53ff92b5282562b11b0838f194ffde95e17",
@@ -362,5 +363,6 @@
   "video/hero-loop-3.mp4": "38816422c28976018ff60cfe12c40388290b052dda23b90539b273ce6c71c552",
   "video/hero-loop-wide-2.mp4": "0f8701c7826aa1759f4cfef44265b25875e4781568d864fc93e63d99df4e239b",
   "video/hero-loop-4.mp4": "2ba304e666e13a8b4a1ce1c769adb57d20bd8a490d2796a1446eb48bd663326f",
-  "video/brother-jimi-trailer.mp4": "73cfdaf200db4b9ae20025e36c035c7edb1e55335ca54ea56a2994896205dd4e"
+  "video/brother-jimi-trailer.mp4": "73cfdaf200db4b9ae20025e36c035c7edb1e55335ca54ea56a2994896205dd4e",
+  "video/brother-jimi-trailer-2.mp4": "03b7bf9d7c96ba19449be7c33cfde1d4ef2122da9771034d14a90be59c52ac0e"
 }
