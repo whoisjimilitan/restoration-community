@@ -156,12 +156,14 @@ footer nav a:hover{color:var(--bone)}
 }
 @media (prefers-reduced-motion:reduce){.art img{animation:none}*{transition:none!important}}
 
-/* Opening: the real room, presented as an archive photograph beside the words (v111) */
+/* Opening: the real room, presented as an archive photograph beside the words (v113) */
 .title{min-height:auto;justify-content:flex-start;padding-top:calc(64px + env(safe-area-inset-top))}
 .copy{padding-bottom:40px}
 .archive{order:-1;margin:0 var(--gut) 30px}
 .mat{border:1px solid rgba(236,229,216,.2);padding:clamp(8px,1.1vw,14px);background:var(--ink-2)}
 .mat img{display:block;width:100%;height:auto}
+.mat{position:relative;padding-bottom:clamp(30px,3.2vw,42px)}
+.stamp{position:absolute;left:clamp(8px,1.1vw,14px);bottom:clamp(9px,1vw,14px);font:500 10px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--dim)}
 .archive figcaption{font:400 14px/1.55 var(--sans);color:var(--dim);margin-top:14px;max-width:46ch}
 @media (min-width:900px){
   .title{min-height:100svh;display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);align-items:center;gap:60px;padding:72px var(--gut);justify-content:normal}
@@ -191,8 +193,8 @@ footer nav a:hover{color:var(--bone)}
       <p class="copied" data-copied aria-live="polite"></p>
     </div>
     <figure class="archive">
-      <div class="mat"><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 54vw, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066" fetchpriority="high"></div>
-      <figcaption>My Toronto apartment, where I encountered Jesus Christ in 2015.</figcaption>
+      <div class="mat"><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 54vw, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066" fetchpriority="high"><span class="stamp">Toronto · 2015</span></div>
+      <figcaption>My apartment, where I encountered Jesus Christ.</figcaption>
     </figure>
   </section>
 
