@@ -156,7 +156,7 @@ footer nav a:hover{color:var(--bone)}
 }
 @media (prefers-reduced-motion:reduce){.art img{animation:none}*{transition:none!important}}
 
-/* Opening: the real room, presented as an archive photograph beside the words (v121) */
+/* Opening: the real room, presented as an archive photograph beside the words (v124) */
 .title{min-height:auto;justify-content:flex-start;padding-top:calc(64px + env(safe-area-inset-top))}
 .copy{padding-bottom:40px}
 .archive{order:-1;margin:0 var(--gut) 30px}
@@ -183,6 +183,30 @@ footer.closing .share{color:#0b0a09;border-color:rgba(11,10,9,.35)}
 footer.closing .share:hover{border-color:#0b0a09}
 footer.closing .copied{color:#4a453e}
 @media (min-width:900px){footer.closing{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}}
+
+/* v122: the opening's hierarchy follows its purpose. Her prayer leads beside the room, the name signs it,
+   and the caption that names Jesus Christ reads clearly. Sizes only; nothing added. */
+.title h1{font-size:clamp(28px,7.6vw,44px)}
+.title .tag{max-width:none;margin-top:22px}
+.title .tag blockquote{font-size:clamp(23px,6.2vw,30px);line-height:1.3;max-width:15em}
+.title .tag figcaption{font-size:14px;margin-top:12px}
+.archive figcaption{font-size:15px;color:var(--soft)}
+/* a breath between the photo with its caption and the name, on phones (side by side on computers) */
+.title .archive{margin-bottom:56px}
+@media (min-width:900px){
+  .title .archive{margin-bottom:0}
+  .title h1{font-size:clamp(34px,3vw,46px)}
+  .title .tag blockquote{font-size:clamp(30px,2.5vw,38px)}
+}
+
+/* v123: a breath inside the two cards, between the sentence and its link */
+.card .go{margin-top:32px}
+.morning .card h2{line-height:1.25}
+
+/* v123: the caption is written on the print itself, where the date label was, like the label on an old photograph */
+.title .archive{border:1px solid rgba(236,229,216,.2);background:var(--ink-2);padding:clamp(8px,1.1vw,14px) clamp(8px,1.1vw,14px) clamp(12px,1.3vw,16px)}
+.title .archive .mat{border:0;padding:0;background:none}
+.title .archive figcaption{margin:12px 2px 0;max-width:none;font-size:clamp(13px,3.5vw,15px);text-wrap:balance}
 </style>
 </head>
 <body>
@@ -202,7 +226,7 @@ footer.closing .copied{color:#4a453e}
       </div>
     </div>
     <figure class="archive">
-      <div class="mat"><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 54vw, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066" fetchpriority="high"><span class="stamp">Toronto · 2015</span></div>
+      <div class="mat"><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 54vw, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066" fetchpriority="high"></div>
       <figcaption>My apartment, where I encountered Jesus Christ.</figcaption>
     </figure>
   </section>
@@ -246,7 +270,7 @@ footer.closing .copied{color:#4a453e}
 
 <div class="player" role="dialog" aria-modal="true" aria-label="Brother Jimi, trailer" data-player hidden>
   <video playsinline controls preload="none" poster="/images/film/trailer-poster-3.jpg">
-    <source src="/video/brother-jimi-trailer-2.mp4" type="video/mp4">
+    <source src="/video/brother-jimi-trailer-4.mp4" type="video/mp4">
   </video>
   <button class="close" type="button" data-close aria-label="Close trailer">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
