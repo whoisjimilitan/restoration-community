@@ -156,7 +156,7 @@ footer nav a:hover{color:var(--bone)}
 }
 @media (prefers-reduced-motion:reduce){.art img{animation:none}*{transition:none!important}}
 
-/* Opening: the real room, presented as an archive photograph beside the words (v126) */
+/* Opening: the real room, presented as an archive photograph beside the words (v127) */
 .title{min-height:auto;justify-content:flex-start;padding-top:calc(64px + env(safe-area-inset-top))}
 .copy{padding-bottom:40px}
 .archive{order:-1;margin:0 var(--gut) 30px}
@@ -211,6 +211,18 @@ footer.closing .copied{color:#4a453e}
 /* v125: "This morning" sets up today's letter, in the same shape as "The story so far" above Accra */
 .morning .today-k{margin:32px 0 0}
 .morning .today-k + .go{margin-top:14px}
+
+/* v127: the city card mirrors the letter card (a line, a small label, a link). No label above it:
+   "so others can encounter Him too" leads straight into the city. */
+.next .when-k{margin:32px 0 0;max-width:none;letter-spacing:.24em}
+.next .when-k + .go{margin-top:14px}
+@media (max-width:370px){.next .when-k{letter-spacing:.14em}}
+/* The opening breathes on phones: each part read one at a time */
+@media (max-width:899px){
+  .title .tag{margin-top:30px}
+  .title .tag blockquote{font-size:clamp(21px,5.6vw,30px)}
+  .title .acts{margin-top:40px}
+}
 </style>
 </head>
 <body>
@@ -243,11 +255,11 @@ footer.closing .copied{color:#4a453e}
   </section>
 
   <section class="next" aria-labelledby="next-title">
-    <p class="kicker" data-n="label">The story so far</p>
     <div>
       <a class="card" href="/accra" data-n="link">
         <h2 id="next-title" data-n="title">Accra Encountered Christ</h2>
         <p data-n="facts" hidden></p>
+        <p class="kicker when-k" data-n="when">On Friday 11 December 2026</p>
         <span class="go"><span data-n="go">See the day</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </div>
@@ -295,11 +307,11 @@ footer.closing .copied{color:#4a453e}
   var c=next||list[list.length-1];
   q('link').href='/'+c.slug; q('title').textContent=next?c.title:c.title.replace(/Encounters/,'Encountered');
   if(next){
-    q('label').textContent='The story continues';
+    q('when').hidden=true;
     q('facts').innerHTML=esc(c.dateLong)+'<br>'+esc(c.venue)+'<br>Entry is free.'; q('facts').hidden=false;
     q('go').textContent='Continue';
   } else {
-    q('label').textContent='The story so far';
+    q('when').textContent='On '+c.dateLong; q('when').hidden=false;
     q('facts').hidden=true;
     q('go').textContent='See the day';
   }
