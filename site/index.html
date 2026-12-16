@@ -156,7 +156,7 @@ footer nav a:hover{color:var(--bone)}
 }
 @media (prefers-reduced-motion:reduce){.art img{animation:none}*{transition:none!important}}
 
-/* Opening: the real room, presented as an archive photograph beside the words (v117) */
+/* Opening: the real room, presented as an archive photograph beside the words (v119) */
 .title{min-height:auto;justify-content:flex-start;padding-top:calc(64px + env(safe-area-inset-top))}
 .copy{padding-bottom:40px}
 .archive{order:-1;margin:0 var(--gut) 30px}
@@ -171,47 +171,78 @@ footer nav a:hover{color:var(--bone)}
   .archive{order:0;margin:0}
   .title h1{font-size:clamp(40px,3.9vw,60px)}
 }
+
+/* v119: the story in order. Her prayer opens; the room arrives inside the story; the close says who he is. */
+.title.opening{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:calc(48px + env(safe-area-inset-top)) var(--gut) calc(48px + env(safe-area-inset-bottom))}
+.opening{align-items:flex-start}
+.opening .copy{padding:0;max-width:820px}
+.opening h1.kicker{font:500 11px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--soft);white-space:normal;margin:0 0 28px}
+.opening .tag{margin:0;max-width:none}
+.opening .tag blockquote{font-size:clamp(28px,7.6vw,52px);line-height:1.22;text-wrap:balance;max-width:15em}
+.opening .tag figcaption{margin-top:16px;font-size:15px}
+.opening .acts{margin-top:36px}
+.story figure.archive.beat{flex-direction:column;align-items:stretch;justify-content:center;margin:0;max-width:900px}
+.story .archive figcaption{margin-top:14px}
+.closing{display:block;min-height:70svh;padding:96px var(--gut) calc(64px + env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:center}
+.closing .name{margin:0;font:300 clamp(30px,8.4vw,64px)/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--bone)}
+.closing .role{margin:18px 0 0;font:300 clamp(19px,5vw,26px)/1.4 var(--sans);color:var(--soft)}
+.closing .acts{margin-top:32px}
+@media (min-width:900px){
+  .title.opening{display:flex;padding:72px var(--gut)}
+  .closing{display:flex}
+}
+
+/* The close comes out of the dark into the light, on the same paper and edge as the daily Status cards */
+.dawn{height:clamp(64px,15.7vw,226px);background:url(/images/film/edge-1.jpg) center/100% 100% no-repeat;margin-top:12svh}
+.closing{background:#f3efe6;color:#0b0a09;min-height:62svh}
+.closing .name{color:#0b0a09}
+footer.closing .role{color:#4a453e}
+.closing .share{color:#0b0a09;border-color:rgba(11,10,9,.35)}
+.closing .share:hover{border-color:#0b0a09}
+.closing .copied{color:#4a453e}
+@media (min-width:900px){ .opening .tag blockquote{font-size:clamp(48px,4.4vw,70px)} }
+.story figure.mother{max-width:640px}
+.story figure.archive .mat{padding-bottom:clamp(8px,1.1vw,14px)}
 </style>
 </head>
 <body>
 
 <main>
-  <section class="title" aria-labelledby="film-title">
-
-
+  <section class="title opening" aria-labelledby="film-title">
     <div class="copy">
-      <p class="kicker">A documentary</p>
-      <h1 id="film-title">BROTHER JIMI</h1>
+      <h1 id="film-title" class="kicker">Brother Jimi<span class="dot" aria-hidden="true"></span><span class="vh">, </span>A documentary</h1>
       <figure class="tag"><blockquote>&ldquo;I just want you to be the child that God said you would be.&rdquo;</blockquote><figcaption>My mother&rsquo;s last words</figcaption></figure>
       <div class="acts">
         <button class="play" type="button" data-play aria-haspopup="dialog">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>
         Play trailer
         </button>
-        <button class="share" type="button" data-share-film>Share</button>
       </div>
-      <p class="copied" data-copied aria-live="polite"></p>
     </div>
-    <figure class="archive">
-      <div class="mat"><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 54vw, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066" fetchpriority="high"><span class="stamp">Toronto · 2015</span></div>
-      <figcaption>My apartment, where I encountered Jesus Christ.</figcaption>
-    </figure>
   </section>
 
   <section class="story" aria-label="The film">
     <p class="open beat">My mother died praying for me.</p>
+    <figure class="archive beat mother">
+      <div class="mat"><img src="/images/film/mother-1.jpg" alt="Jimi’s mother as a young woman, in a sepia studio portrait: a striped headwrap, leaning on the back of a cane chair, smiling at the camera." width="801" height="589" loading="lazy"></div>
+      <figcaption>My mother.</figcaption>
+    </figure>
     <p class="beat">For years after she was gone, I lived as someone else.</p>
+    <figure class="archive beat">
+      <div class="mat"><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 900px, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066" loading="lazy"></div>
+      <figcaption>My apartment, where it happened.</figcaption>
+    </figure>
     <p class="turn beat">Then one night in May 2015, alone in front of that same television, I encountered Jesus Christ.</p>
     <p class="sent beat">Now I go from city to city, so others can encounter Him too.</p>
   </section>
 
   <section class="next" aria-labelledby="next-title">
-    <p class="kicker" data-n="label">The story continues</p>
+    <p class="kicker" data-n="label">The story so far</p>
     <div>
       <a class="card" href="/accra" data-n="link">
         <h2 id="next-title" data-n="title">Accra Encounters Christ</h2>
-        <p data-n="facts">Friday 11 December 2026<br>The Patmos Christian Retreat, Accra<br>Entry is free.</p>
-        <span class="go"><span data-n="go">Continue</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <p data-n="facts" hidden></p>
+        <span class="go"><span data-n="go">See the day</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </div>
   </section>
@@ -221,15 +252,18 @@ footer nav a:hover{color:var(--bone)}
     <div>
       <a class="card" href="/counsel" data-today>
         <h2 id="counsel-title">Between cities, I write to you every morning.</h2>
-        <span class="go"><span>Read today&rsquo;s letter</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="go"><span data-today-title>Read today&rsquo;s letter</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </div>
   </section>
 </main>
 
-<footer class="end">
-  <p class="kicker">Brother Jimi</p>
-  <p class="kicker role">A servant of Jesus Christ</p>
+<div class="dawn" aria-hidden="true"></div>
+<footer class="end closing">
+  <p class="name">Brother Jimi</p>
+  <p class="role">A servant of Jesus Christ</p>
+  <div class="acts"><button class="share" type="button" data-share-film>Share</button></div>
+  <p class="copied" data-copied aria-live="polite"></p>
 </footer>
 
 <div class="player" role="dialog" aria-modal="true" aria-label="Brother Jimi, trailer" data-player hidden>
@@ -255,11 +289,11 @@ footer nav a:hover{color:var(--bone)}
   q('link').href='/'+c.slug; q('title').textContent=c.title;
   if(next){
     q('label').textContent='The story continues';
-    q('facts').innerHTML=esc(c.dateLong)+'<br>'+esc(c.venue)+'<br>Entry is free.';
+    q('facts').innerHTML=esc(c.dateLong)+'<br>'+esc(c.venue)+'<br>Entry is free.'; q('facts').hidden=false;
     q('go').textContent='Continue';
   } else {
     q('label').textContent='The story so far';
-    q('facts').innerHTML=esc(c.dateLong)+'<br>Thank you, '+esc(c.city)+'.';
+    q('facts').hidden=true;
     q('go').textContent='See the day';
   }
 })();
@@ -293,7 +327,7 @@ footer nav a:hover{color:var(--bone)}
 })();
 
 /* Between cities: the card opens today's letter at its own address */
-(function(){ var a=document.querySelector('[data-today]'), t=window.todaysLetter&&window.todaysLetter(); if(a&&t) a.href='/counsel/'+t.slug; })();
+(function(){ var a=document.querySelector('[data-today]'), t=window.todaysLetter&&window.todaysLetter(); if(a&&t){ a.href='/counsel/'+t.slug; var n=a.querySelector('[data-today-title]'); if(n) n.textContent=t.title; } })();
 </script>
 </body>
 </html>
