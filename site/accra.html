@@ -494,6 +494,9 @@ input[type=text]:focus,select:focus{outline:none;border-color:var(--ink)}
 
   /* After the event: the record of the day, and where the story goes next */
   if(STATE==='after'){
+    /* After the day, the page is a witness to it: the heading turns to the past */
+    var hh=document.querySelector('.hero [data-c="title"]'); if(hh) hh.textContent=C.title.replace(/Encounters/,'Encountered');
+    var hd=document.querySelector('.hero [data-c="dateLong"]'); if(hd) hd.textContent='On '+C.dateLong;
     var recs=C.records||[], box=$('[data-records]');
     if(recs.length){
       $('[data-rec-empty]').hidden=true;

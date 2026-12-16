@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Brother Jimi, a servant of Jesus Christ</title>
-<meta name="description" content="His mother died praying for him. For years he lived as someone else. Then one night in May 2015, alone in front of a television, he encountered Jesus Christ. Watch the documentary.">
+<meta name="description" content="His mother died praying for him. For years he lived as someone else. Then one night in May 2015, alone in front of a television, he encountered Jesus Christ. Watch the trailer.">
 <meta property="og:type" content="video.movie">
 <meta property="og:site_name" content="Brother Jimi">
 <meta property="og:title" content="Brother Jimi">
@@ -156,7 +156,7 @@ footer nav a:hover{color:var(--bone)}
 }
 @media (prefers-reduced-motion:reduce){.art img{animation:none}*{transition:none!important}}
 
-/* Opening: the real room, presented as an archive photograph beside the words (v124) */
+/* Opening: the real room, presented as an archive photograph beside the words (v126) */
 .title{min-height:auto;justify-content:flex-start;padding-top:calc(64px + env(safe-area-inset-top))}
 .copy{padding-bottom:40px}
 .archive{order:-1;margin:0 var(--gut) 30px}
@@ -207,6 +207,10 @@ footer.closing .copied{color:#4a453e}
 .title .archive{border:1px solid rgba(236,229,216,.2);background:var(--ink-2);padding:clamp(8px,1.1vw,14px) clamp(8px,1.1vw,14px) clamp(12px,1.3vw,16px)}
 .title .archive .mat{border:0;padding:0;background:none}
 .title .archive figcaption{margin:12px 2px 0;max-width:none;font-size:clamp(13px,3.5vw,15px);text-wrap:balance}
+
+/* v125: "This morning" sets up today's letter, in the same shape as "The story so far" above Accra */
+.morning .today-k{margin:32px 0 0}
+.morning .today-k + .go{margin-top:14px}
 </style>
 </head>
 <body>
@@ -242,7 +246,7 @@ footer.closing .copied{color:#4a453e}
     <p class="kicker" data-n="label">The story so far</p>
     <div>
       <a class="card" href="/accra" data-n="link">
-        <h2 id="next-title" data-n="title">Accra Encounters Christ</h2>
+        <h2 id="next-title" data-n="title">Accra Encountered Christ</h2>
         <p data-n="facts" hidden></p>
         <span class="go"><span data-n="go">See the day</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
@@ -254,6 +258,7 @@ footer.closing .copied{color:#4a453e}
     <div>
       <a class="card" href="/counsel" data-today>
         <h2 id="counsel-title">Between cities, I write to you every morning.</h2>
+        <p class="kicker today-k" data-today-k hidden>This morning</p>
         <span class="go"><span data-today-title>Read today&rsquo;s letter</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </div>
@@ -288,7 +293,7 @@ footer.closing .copied{color:#4a453e}
   function esc(t){ var d=document.createElement('div'); d.textContent=t; return d.innerHTML; }
   var next=list.filter(function(c){ return now<Date.parse(c.eventEnds); })[0];
   var c=next||list[list.length-1];
-  q('link').href='/'+c.slug; q('title').textContent=c.title;
+  q('link').href='/'+c.slug; q('title').textContent=next?c.title:c.title.replace(/Encounters/,'Encountered');
   if(next){
     q('label').textContent='The story continues';
     q('facts').innerHTML=esc(c.dateLong)+'<br>'+esc(c.venue)+'<br>Entry is free.'; q('facts').hidden=false;
@@ -329,7 +334,7 @@ footer.closing .copied{color:#4a453e}
 })();
 
 /* Between cities: the card opens today's letter at its own address */
-(function(){ var a=document.querySelector('[data-today]'), t=window.todaysLetter&&window.todaysLetter(); if(a&&t){ a.href='/counsel/'+t.slug; var n=a.querySelector('[data-today-title]'); if(n) n.textContent=t.title; } })();
+(function(){ var a=document.querySelector('[data-today]'), t=window.todaysLetter&&window.todaysLetter(); if(a&&t){ a.href='/counsel/'+t.slug; var n=a.querySelector('[data-today-title]'); if(n){ n.textContent=t.title; var k=a.querySelector('[data-today-k]'); if(k) k.hidden=false; } } })();
 </script>
 </body>
 </html>
