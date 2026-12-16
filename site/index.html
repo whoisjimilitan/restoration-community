@@ -156,7 +156,7 @@ footer nav a:hover{color:var(--bone)}
 }
 @media (prefers-reduced-motion:reduce){.art img{animation:none}*{transition:none!important}}
 
-/* Opening: the real room, presented as an archive photograph beside the words (v119) */
+/* Opening: the real room, presented as an archive photograph beside the words (v121) */
 .title{min-height:auto;justify-content:flex-start;padding-top:calc(64px + env(safe-area-inset-top))}
 .copy{padding-bottom:40px}
 .archive{order:-1;margin:0 var(--gut) 30px}
@@ -172,45 +172,27 @@ footer nav a:hover{color:var(--bone)}
   .title h1{font-size:clamp(40px,3.9vw,60px)}
 }
 
-/* v119: the story in order. Her prayer opens; the room arrives inside the story; the close says who he is. */
-.title.opening{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:calc(48px + env(safe-area-inset-top)) var(--gut) calc(48px + env(safe-area-inset-bottom))}
-.opening{align-items:flex-start}
-.opening .copy{padding:0;max-width:820px}
-.opening h1.kicker{font:500 11px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--soft);white-space:normal;margin:0 0 28px}
-.opening .tag{margin:0;max-width:none}
-.opening .tag blockquote{font-size:clamp(28px,7.6vw,52px);line-height:1.22;text-wrap:balance;max-width:15em}
-.opening .tag figcaption{margin-top:16px;font-size:15px}
-.opening .acts{margin-top:36px}
-.story figure.archive.beat{flex-direction:column;align-items:stretch;justify-content:center;margin:0;max-width:900px}
-.story .archive figcaption{margin-top:14px}
-.closing{display:block;min-height:70svh;padding:96px var(--gut) calc(64px + env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:center}
-.closing .name{margin:0;font:300 clamp(30px,8.4vw,64px)/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--bone)}
-.closing .role{margin:18px 0 0;font:300 clamp(19px,5vw,26px)/1.4 var(--sans);color:var(--soft)}
-.closing .acts{margin-top:32px}
-@media (min-width:900px){
-  .title.opening{display:flex;padding:72px var(--gut)}
-  .closing{display:flex}
-}
-
-/* The close comes out of the dark into the light, on the same paper and edge as the daily Status cards */
+/* v120: the v117 opening, story and cards; the close comes out of the dark into the light,
+   on the same paper and edge as the daily Status cards. One Share, at the end. */
 .dawn{height:clamp(64px,15.7vw,226px);background:url(/images/film/edge-1.jpg) center/100% 100% no-repeat;margin-top:12svh}
-.closing{background:#f3efe6;color:#0b0a09;min-height:62svh}
-.closing .name{color:#0b0a09}
-footer.closing .role{color:#4a453e}
-.closing .share{color:#0b0a09;border-color:rgba(11,10,9,.35)}
-.closing .share:hover{border-color:#0b0a09}
-.closing .copied{color:#4a453e}
-@media (min-width:900px){ .opening .tag blockquote{font-size:clamp(48px,4.4vw,70px)} }
-.story figure.mother{max-width:640px}
-.story figure.archive .mat{padding-bottom:clamp(8px,1.1vw,14px)}
+footer.closing{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;min-height:62svh;margin:0;padding:72px var(--gut) calc(64px + env(safe-area-inset-bottom));background:#f3efe6;color:#0b0a09}
+footer.closing .name{margin:0;font:300 clamp(30px,8.4vw,64px)/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#0b0a09}
+footer.closing .role{margin:18px 0 0;font:300 clamp(19px,5vw,26px)/1.4 var(--sans);color:#4a453e}
+footer.closing .acts{margin-top:32px}
+footer.closing .share{color:#0b0a09;border-color:rgba(11,10,9,.35)}
+footer.closing .share:hover{border-color:#0b0a09}
+footer.closing .copied{color:#4a453e}
+@media (min-width:900px){footer.closing{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}}
 </style>
 </head>
 <body>
 
 <main>
-  <section class="title opening" aria-labelledby="film-title">
+  <section class="title" aria-labelledby="film-title">
+
+
     <div class="copy">
-      <h1 id="film-title" class="kicker">Brother Jimi<span class="dot" aria-hidden="true"></span><span class="vh">, </span>A documentary</h1>
+      <h1 id="film-title">BROTHER JIMI</h1>
       <figure class="tag"><blockquote>&ldquo;I just want you to be the child that God said you would be.&rdquo;</blockquote><figcaption>My mother&rsquo;s last words</figcaption></figure>
       <div class="acts">
         <button class="play" type="button" data-play aria-haspopup="dialog">
@@ -219,19 +201,15 @@ footer.closing .role{color:#4a453e}
         </button>
       </div>
     </div>
+    <figure class="archive">
+      <div class="mat"><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 54vw, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066" fetchpriority="high"><span class="stamp">Toronto · 2015</span></div>
+      <figcaption>My apartment, where I encountered Jesus Christ.</figcaption>
+    </figure>
   </section>
 
   <section class="story" aria-label="The film">
     <p class="open beat">My mother died praying for me.</p>
-    <figure class="archive beat mother">
-      <div class="mat"><img src="/images/film/mother-1.jpg" alt="Jimi’s mother as a young woman, in a sepia studio portrait: a striped headwrap, leaning on the back of a cane chair, smiling at the camera." width="801" height="589" loading="lazy"></div>
-      <figcaption>My mother.</figcaption>
-    </figure>
     <p class="beat">For years after she was gone, I lived as someone else.</p>
-    <figure class="archive beat">
-      <div class="mat"><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 900px, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066" loading="lazy"></div>
-      <figcaption>My apartment, where it happened.</figcaption>
-    </figure>
     <p class="turn beat">Then one night in May 2015, alone in front of that same television, I encountered Jesus Christ.</p>
     <p class="sent beat">Now I go from city to city, so others can encounter Him too.</p>
   </section>
@@ -313,7 +291,7 @@ footer.closing .role{color:#4a453e}
   btn.addEventListener('click',open);
 
   /* Share: the phone's own share sheet, with copy as the fallback. No phone number. */
-  var url='https://brotherjimi.com', text='Brother Jimi. A documentary. His mother died praying for him. Watch the trailer:',
+  var url='https://brotherjimi.com', text='Brother Jimi. His mother died praying for him. Watch the trailer:',
       copied=document.querySelector('[data-copied]');
   document.querySelector('[data-share-film]').addEventListener('click',function(){
     if(navigator.share){ navigator.share({title:'Brother Jimi',text:text,url:url}).catch(function(){}); return; }
