@@ -223,36 +223,80 @@ footer.closing .copied{color:#4a453e}
   .title .tag blockquote{font-size:clamp(21px,5.6vw,30px)}
   .title .acts{margin-top:40px}
 }
+/* v129: the testimony as a visual story: her words, the Weje years, the apartment, the encounter */
+/* ===== visual story preview ===== */
+.op{min-height:100svh;display:flex;flex-direction:column;padding:0 var(--gut)}
+.op .words{margin:auto 0;padding-top:12svh}
+.words blockquote{margin:0;font:italic 400 clamp(29px,7.8vw,46px)/1.26 var(--serif);color:var(--bone);text-wrap:balance;max-width:14em}
+.words figcaption{margin-top:18px;font:400 15px/1.3 var(--sans);color:var(--dim)}
+.op .sign{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:28px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.op .sign h1{font:300 15px/1 var(--sans);letter-spacing:.32em;margin:0}
+.op .play{height:46px;padding:0 20px 0 16px;font-size:15px}
+.beat1{min-height:80svh;display:flex;align-items:center;padding:0 var(--gut)}
+.beat1 p,.beat4 p{margin:0;max-width:16em;font:300 clamp(29px,7.6vw,40px)/1.2 var(--sans);letter-spacing:-.02em}
+.weje{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:48px var(--gut)}
+.weje figure{margin:0;width:min(68%,340px)}
+.weje img{display:block;width:100%;height:auto}
+.weje figure{position:relative}
+.weje .yr{position:absolute;left:10px;bottom:9px;font:500 11px/1 var(--sans);letter-spacing:.24em;color:var(--bone);text-shadow:0 1px 3px rgba(0,0,0,.55)}
+@media (min-width:900px){.weje .yr{left:14px;bottom:12px;font-size:12px}}
+.weje p{margin:22px 0 0;max-width:18em;font:300 clamp(22px,5.8vw,30px)/1.4 var(--sans);color:var(--bone)}
+.apt{padding:12svh 0 0}
+.apt .frame{position:relative;width:100%;height:125vw;max-height:84svh;overflow:hidden;cursor:pointer;transition:height .95s cubic-bezier(.65,0,.25,1)}
+.apt .frame img{width:100%;height:100%;object-fit:cover;object-position:92% 50%;display:block;transition:object-position .95s cubic-bezier(.65,0,.25,1)}
+.apt.in .frame{height:66.667vw;max-height:none}
+.apt.in .frame img{object-position:50% 50%}
+.enter{display:inline-flex;align-items:center;gap:10px;margin:22px var(--gut) 0;height:48px;padding:0 20px;border:1px solid rgba(236,229,216,.35);border-radius:4px;background:none;color:var(--bone);font:600 15px/1 var(--sans);letter-spacing:.02em;cursor:pointer;transition:opacity .4s,border-color .2s}
+.enter:hover{border-color:var(--bone)}
+.enter svg{width:16px;height:16px}
+.apt.in .enter{opacity:0;pointer-events:none}
+.enc{margin:0;padding:48px var(--gut) 18svh;max-width:17em;font:300 clamp(22px,5.8vw,30px)/1.4 var(--sans);color:var(--bone)}
+.enc .lead{display:block}
+.enc strong{display:block;margin-top:.5em;font:400 clamp(40px,10.6vw,58px)/1.06 var(--sans);letter-spacing:-.025em;color:var(--bone)}
+.apt.in .enc{padding-top:28px}
+.beat4{min-height:80svh;display:flex;align-items:center;padding:0 var(--gut)}
+@media (prefers-reduced-motion: reduce){.apt .frame,.apt .frame img{transition:none}}
+@media (min-width:900px){
+  .op .words{padding-top:16svh}
+  .words blockquote{font-size:clamp(40px,3.8vw,60px)}
+  .op .sign{padding:32px 0 40px}
+  .weje{flex-direction:row;align-items:center;gap:64px}
+  .weje figure{width:min(32vw,440px);flex:none}
+  .weje p{margin:0;font-size:clamp(28px,2.4vw,38px)}
+  .apt{--fw:min(88vw,1320px)}
+  .apt .frame{width:var(--fw);margin:0 auto;height:calc(var(--fw)*.5);max-height:none}
+  .apt.in .frame{height:calc(var(--fw)/1.5)}
+  .apt .enter{display:flex;width:max-content;margin:24px auto 0}
+  .apt.in .enter{display:none}
+  .enc{max-width:none;width:var(--fw);margin:0 auto;padding-left:0;padding-right:0}
+  .enc .lead{max-width:30em}
+  .enc strong{font-size:clamp(48px,4.4vw,72px)}
+}
 </style>
 </head>
 <body>
 
 <main>
-  <section class="title" aria-labelledby="film-title">
-
-
-    <div class="copy">
-      <h1 id="film-title">BROTHER JIMI</h1>
-      <figure class="tag"><blockquote>&ldquo;I just want you to be the child that God said you would be.&rdquo;</blockquote><figcaption>My mother&rsquo;s last words</figcaption></figure>
-      <div class="acts">
-        <button class="play" type="button" data-play aria-haspopup="dialog">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>
-        Play trailer
-        </button>
-      </div>
-    </div>
-    <figure class="archive">
-      <div class="mat"><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 54vw, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066" fetchpriority="high"></div>
-      <figcaption>My living room, where I met Jesus Christ.</figcaption>
-    </figure>
+  <section class="op" aria-labelledby="film-title">
+    <figure class="words"><blockquote>&ldquo;I just want you to be the child that God said you would be.&rdquo;</blockquote><figcaption>My mother&rsquo;s last words</figcaption></figure>
+    <div class="sign"><h1 id="film-title">BROTHER JIMI</h1>
+      <button class="play" type="button" data-play aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>Play trailer</button></div>
   </section>
 
-  <section class="story" aria-label="The film">
-    <p class="open beat">My mother died praying for me.</p>
-    <p class="beat">For years after she was gone, I lived as someone else.</p>
-    <p class="turn beat">Then one night in May 2015, alone in front of that same television, I encountered Jesus Christ.</p>
-    <p class="sent beat">Now I go from city to city, so others can encounter Him too.</p>
+  <section class="beat1"><p>My mother died praying for me.</p></section>
+
+  <section class="weje">
+    <figure><img src="/images/film/weje-2013.jpg" alt="Jimi in his Weje years, in a cap and dark glasses, laughing with friends at a party." width="1023" height="1537" loading="lazy"><span class="yr">2013</span></figure>
+    <p>For years after she was gone, I lived as someone else.</p>
   </section>
+
+  <section class="apt" data-apt>
+    <div class="frame" data-frame><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 88vw, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066"></div>
+    <button class="enter" type="button" data-enter>Enter the story<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v13M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <p class="enc" data-enc><span class="lead">Then one night in May 2015, alone in front of that same television,</span> <strong>I encountered Jesus Christ.</strong></p>
+  </section>
+
+  <section class="beat4"><p>Now I go from city to city, so others can encounter Him too.</p></section>
 
   <section class="next" aria-labelledby="next-title">
     <div>
@@ -348,5 +392,14 @@ footer.closing .copied{color:#4a453e}
 /* Between cities: the card opens today's letter at its own address */
 (function(){ var a=document.querySelector('[data-today]'), t=window.todaysLetter&&window.todaysLetter(); if(a&&t){ a.href='/counsel/'+t.slug; var n=a.querySelector('[data-today-title]'); if(n){ n.textContent=t.title; var k=a.querySelector('[data-today-k]'); if(k) k.hidden=false; } } })();
 </script>
-</body>
+<script>
+(function(){
+  var apt=document.querySelector('[data-apt]'),fr=apt.querySelector('[data-frame]'),btn=apt.querySelector('[data-enter]'),enc=apt.querySelector('[data-enc]');
+  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function enter(){ if(apt.classList.contains('in'))return; apt.classList.add('in');
+    setTimeout(function(){ var fb=fr.getBoundingClientRect(), fh=fb.width/1.5, t=fb.top+scrollY-(innerWidth>=900?24:0), sb=enc.querySelector('strong').getBoundingClientRect().bottom-fb.bottom, eb=fb.top+scrollY+fh+sb-innerHeight+64, y=Math.max(t,Math.min(eb,t+fh*.3)); scrollTo({top:y,behavior:rm?'auto':'smooth'}); }, rm?0:500);
+    setTimeout(function(){ enc.setAttribute('tabindex','-1'); enc.focus({preventScroll:true}); }, rm?0:1400); }
+  btn.addEventListener('click',enter); fr.addEventListener('click',enter);
+})();
+</script></body>
 </html>
