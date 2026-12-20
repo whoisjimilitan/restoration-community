@@ -20,6 +20,8 @@
 <link rel="icon" href="/images/favicon-2026-12e.svg" type="image/svg+xml">
 <link rel="icon" href="/images/favicon-2026-12.png" type="image/png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon-2026-12.png">
+<script>/* v131: her words arrive once per visit, in three beats; never with Reduce Motion */
+(function(){var d=document.documentElement;try{if(matchMedia('(prefers-reduced-motion: reduce)').matches||sessionStorage.getItem('mw'))return;sessionStorage.setItem('mw','1');d.classList.add('mw');setTimeout(function(){d.classList.remove('mw')},6000)}catch(e){}})();</script>
 <link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/libre-caslon-text-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -148,6 +150,11 @@ footer.closing .copied{color:#4a453e}
 .op .words{margin:auto 0;padding-top:12svh}
 .words blockquote{margin:0;font:italic 400 clamp(29px,7.8vw,46px)/1.26 var(--serif);color:var(--bone);text-wrap:balance;max-width:14em}
 .words figcaption{margin-top:18px;font:400 15px/1.3 var(--sans);color:var(--dim)}
+/* v131: her sentence breaks where she breathes ("I just want you" / "to be the child that God" / "said you would be."),
+   and on the first visit each beat fades in where it sits, on the curve and pace of Enter the story. Opacity only. */
+.words .ph:first-child,.words .br{display:block}
+.mw .words .ph,.mw .words figcaption{opacity:0;transition:opacity .95s cubic-bezier(.65,0,.25,1)}
+.mw .words .on{opacity:1}
 .op .sign{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:28px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 .op .sign h1{font:300 15px/1 var(--sans);letter-spacing:.32em;margin:0}
 .op .play{height:46px;padding:0 20px 0 16px;font-size:15px}
@@ -197,7 +204,7 @@ footer.closing .copied{color:#4a453e}
 
 <main>
   <section class="op" aria-labelledby="film-title">
-    <figure class="words"><blockquote>&ldquo;I just want you to be the child that God said you would be.&rdquo;</blockquote><figcaption>My mother&rsquo;s last words</figcaption></figure>
+    <figure class="words"><blockquote><span class="ph">&ldquo;I just want you</span> <span class="ph">to be the child</span> <span class="ph">that God<span class="br"></span> said you would be.&rdquo;</span></blockquote><figcaption>My mother&rsquo;s last words to me</figcaption></figure>
     <div class="sign"><h1 id="film-title">BROTHER JIMI</h1>
       <button class="play" type="button" data-play aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>Play trailer</button></div>
   </section>
@@ -319,6 +326,15 @@ footer.closing .copied{color:#4a453e}
     setTimeout(function(){ var fb=fr.getBoundingClientRect(), fh=fb.width/1.5, t=fb.top+scrollY-(innerWidth>=900?24:0), sb=enc.querySelector('strong').getBoundingClientRect().bottom-fb.bottom, eb=fb.top+scrollY+fh+sb-innerHeight+64, y=Math.max(t,Math.min(eb,t+fh*.3)); scrollTo({top:y,behavior:rm?'auto':'smooth'}); }, rm?0:500);
     setTimeout(function(){ enc.setAttribute('tabindex','-1'); enc.focus({preventScroll:true}); }, rm?0:1400); }
   btn.addEventListener('click',enter); fr.addEventListener('click',enter);
+})();
+</script>
+<script>
+(function(){
+  var d=document.documentElement; if(!d.classList.contains('mw')) return;
+  var w=document.querySelectorAll('.words .ph'), c=document.querySelector('.words figcaption'), done=false;
+  function go(){ if(done) return; done=true;
+    [[w[0],250],[w[1],1100],[w[2],1950],[c,3400]].forEach(function(x){ setTimeout(function(){ x[0].classList.add('on'); }, x[1]); }); }
+  if(document.fonts&&document.fonts.load){ document.fonts.load('italic 400 40px "Libre Caslon Text"').then(go,go); setTimeout(go,800); } else go();
 })();
 </script></body>
 </html>
