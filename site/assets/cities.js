@@ -6,9 +6,9 @@ window.CITIES = [
     slug: "accra",
     title: "Accra Encounters Christ",
     city: "Accra",
-    dateLong: "Friday 11 December 2026",
+    dateLong: "Friday 5 February 2027",
     venue: "The Patmos Christian Retreat, Accra",
-    eventEnds: "2026-12-12T00:00:00Z"
+    eventEnds: "2027-02-06T00:00:00Z"
   }
   /* , { slug: "next-city", title: "...", city: "...", dateLong: "...", venue: "...", eventEnds: "..." } */
 ];
