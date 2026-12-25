@@ -55,7 +55,7 @@ FILES = [
     "images/counsel/look-forward-to-jesus-og.jpg", "images/counsel/look-forward-to-jesus-post.jpg", "images/counsel/look-forward-to-jesus-status.jpg",
     "images/counsel/love-god-above-all-og.jpg", "images/counsel/love-god-above-all-post.jpg", "images/counsel/love-god-above-all-status.jpg",
     "images/counsel/nothing-happens-for-nothing-og.jpg", "images/counsel/nothing-happens-for-nothing-post.jpg", "images/counsel/nothing-happens-for-nothing-status.jpg",
-    "images/counsel/our-new-hope-og.jpg", "images/counsel/our-new-hope-post.jpg", "images/counsel/our-new-hope-status.jpg",
+    "images/counsel/our-new-hope-og.jpg", "images/counsel/our-new-hope-post.jpg", "images/counsel/our-new-hope-status.jpg", "images/counsel/our-new-hope-og-v2.jpg",
     "images/counsel/relationships-approved-by-god-og.jpg", "images/counsel/relationships-approved-by-god-post.jpg", "images/counsel/relationships-approved-by-god-status.jpg",
     "images/counsel/the-most-precious-gift-og.jpg", "images/counsel/the-most-precious-gift-post.jpg", "images/counsel/the-most-precious-gift-status.jpg",
     "images/counsel/the-person-god-created-you-to-be-og.jpg", "images/counsel/the-person-god-created-you-to-be-post.jpg", "images/counsel/the-person-god-created-you-to-be-status.jpg",

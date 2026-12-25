@@ -37,7 +37,7 @@ window.LETTERS = [
   { date: "2026-12-22", slug: "i-love-you-jesus", title: "I love You, Jesus" },
   { date: "2026-12-23", slug: "we-need-one-another", title: "We need one another" },
   { date: "2026-12-24", slug: "his-mission-should-be-your-mission", title: "His mission should be your mission" },
-  { date: "2026-12-25", slug: "our-new-hope", title: "Our new hope" },
+  { date: "2026-12-25", slug: "our-new-hope", title: "More than a Christmas story" },
   { date: "2026-12-26", slug: "there-is-hope-for-you", title: "There is hope for you" },
   { date: "2026-12-27", slug: "nothing-happens-for-nothing", title: "Nothing happens for nothing" },
   { date: "2026-12-28", slug: "love-god-above-all", title: "Love God above all" },
