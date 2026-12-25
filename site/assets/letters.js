@@ -37,7 +37,7 @@ window.LETTERS = [
   { date: "2026-12-22", slug: "i-love-you-jesus", title: "I love You, Jesus" },
   { date: "2026-12-23", slug: "we-need-one-another", title: "We need one another" },
   { date: "2026-12-24", slug: "his-mission-should-be-your-mission", title: "His mission should be your mission" },
-  { date: "2026-12-25", slug: "our-new-hope", title: "More than a Christmas story" },
+  { date: "2026-12-25", slug: "more-than-a-christmas-story", title: "More than a Christmas story" },
   { date: "2026-12-26", slug: "there-is-hope-for-you", title: "There is hope for you" },
   { date: "2026-12-27", slug: "nothing-happens-for-nothing", title: "Nothing happens for nothing" },
   { date: "2026-12-28", slug: "love-god-above-all", title: "Love God above all" },
@@ -65,7 +65,7 @@ window.NEEDS = [
   { name: "When God seems silent", slugs: ["nothing-happens-for-nothing", "keep-crying-out-in-faith", "wait-for-gods-time"] },
   { name: "When you can’t let go of the past", slugs: ["look-forward-to-jesus", "your-past-is-over", "plead-guilty-and-be-set-free"] },
   { name: "When someone has hurt you", slugs: ["relationships-approved-by-god", "let-go-of-offence", "do-your-words-build-others-up", "one-anothers-strength"] },
-  { name: "When you feel far from God", slugs: ["love-god-above-all", "our-new-hope", "i-love-you-jesus", "courage-to-commit", "the-most-precious-gift", "visit-jesus-in-his-word", "can-last-minute-faith-save-you", "dont-use-jesus-name-as-a-spell", "let-your-words-be-few", "whole-counsel-or-bits-and-pieces"] },
+  { name: "When you feel far from God", slugs: ["love-god-above-all", "more-than-a-christmas-story", "i-love-you-jesus", "courage-to-commit", "the-most-precious-gift", "visit-jesus-in-his-word", "can-last-minute-faith-save-you", "dont-use-jesus-name-as-a-spell", "let-your-words-be-few", "whole-counsel-or-bits-and-pieces"] },
   { name: "When you need a miracle", slugs: ["dont-stop-at-the-miracle", "the-best-place-you-can-ever-be", "your-testimony-is-a-weapon"] },
   { name: "On ordinary days", slugs: ["what-does-jesus-see-in-you", "his-mission-should-be-your-mission", "we-need-one-another", "by-gods-grace", "the-sermon-of-your-life", "put-your-faith-into-practice", "where-is-your-treasure"] }
 ];
