@@ -209,6 +209,11 @@ footer.closing .copied{color:#4a453e}
 .apt.in .frame img{filter:brightness(1)}
 @media (prefers-reduced-motion: reduce){.apt .frame img{transition:none}}
 .doc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;height:54px;padding:0 24px;border:1px solid rgba(236,229,216,.3);border-radius:4px;background:rgba(11,10,9,.6);color:var(--bone);font:600 16px/1 var(--sans);text-decoration:none;white-space:nowrap}
+/* v141: her prayer, seen. Her photo in the Brother Jimi look, repaired and calmed, faces untouched */
+.beat1.mom{flex-direction:column;align-items:flex-start;justify-content:center;padding:48px var(--gut)}
+.mom figure{margin:0 0 26px;width:min(78%,380px)}
+.mom img{display:block;width:100%;height:auto}
+@media (min-width:900px){.beat1.mom{flex-direction:row;align-items:center;gap:64px}.mom figure{margin:0;width:min(34vw,440px);flex:none}}
 </style>
 </head>
 <body>
@@ -220,7 +225,10 @@ footer.closing .copied{color:#4a453e}
       <button class="play" type="button" data-play aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>Play trailer</button></div>
   </section>
 
-  <section class="beat1"><p>My mother died with one prayer in her heart.</p></section>
+  <section class="beat1 mom">
+    <figure><img src="/images/film/mother-and-jimi-calm-1000.jpg" srcset="/images/film/mother-and-jimi-calm-640.jpg 640w, /images/film/mother-and-jimi-calm-1000.jpg 896w" sizes="(min-width:900px) 440px, 78vw" alt="Jimi as a baby on his mother's lap, both looking at the camera." width="896" height="944" loading="lazy"></figure>
+    <p>My mother died with one prayer in her heart.</p>
+  </section>
 
   <section class="weje">
     <figure><img src="/images/film/weje-2013-look.jpg" alt="Jimi in his Weje years, in a cap and dark glasses, laughing with friends at a party." width="1023" height="1537" loading="lazy"><span class="yr">2013</span></figure>
@@ -267,8 +275,8 @@ footer.closing .copied{color:#4a453e}
 </footer>
 
 <div class="player" role="dialog" aria-modal="true" aria-label="Brother Jimi, trailer" data-player hidden>
-  <video playsinline controls preload="none" poster="/images/film/trailer-poster-10.jpg">
-    <source src="/video/brother-jimi-trailer-10.mp4" type="video/mp4">
+  <video playsinline controls preload="none" poster="/images/film/trailer-poster-11.jpg">
+    <source src="/video/brother-jimi-trailer-11.mp4" type="video/mp4">
   </video>
   <a class="doc" href="https://youtu.be/WbfXyY-1D8I" target="_blank" rel="noopener" data-doc hidden>Watch the full documentary</a>
   <button class="close" type="button" data-close aria-label="Close trailer">
