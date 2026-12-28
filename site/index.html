@@ -204,19 +204,11 @@ footer.closing .copied{color:#4a453e}
 .enc{padding-top:22svh}
 .apt.in .enc{padding-top:28px}
 .next:not(.morning){min-height:80svh}
-/* v134: story photos in colour, with torn paper edges */
-.weje figure::after,.apt .frame::after{content:"";position:absolute;inset:0;pointer-events:none}
-.weje figure::after{background:url(/images/film/torn-top.png) top left/256px 16px repeat-x,url(/images/film/torn-bottom.png) bottom left/256px 16px repeat-x,url(/images/film/torn-left.png) top left/16px 256px repeat-y,url(/images/film/torn-right.png) top right/16px 256px repeat-y}
-.apt .frame::after{background:url(/images/film/torn-top.png) top left/256px 16px repeat-x,url(/images/film/torn-bottom.png) bottom left/256px 16px repeat-x}
-.weje .yr{z-index:1;left:16px;bottom:16px}
+/* v140: clean story photos in the Brother Jimi look; the room lifts on "Enter the story" */
 .apt .frame img{filter:brightness(.86);transition:object-position .95s cubic-bezier(.65,0,.25,1),filter 2.4s ease .5s}
 .apt.in .frame img{filter:brightness(1)}
-@media (min-width:900px){
-  .weje figure::after{background-size:384px 24px,384px 24px,24px 384px,24px 384px}
-  .apt .frame::after{background:url(/images/film/torn-top.png) top left/384px 24px repeat-x,url(/images/film/torn-bottom.png) bottom left/384px 24px repeat-x,url(/images/film/torn-left.png) top left/24px 384px repeat-y,url(/images/film/torn-right.png) top right/24px 384px repeat-y}
-  .weje .yr{left:22px;bottom:22px}
-}
 @media (prefers-reduced-motion: reduce){.apt .frame img{transition:none}}
+.doc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;height:54px;padding:0 24px;border:1px solid rgba(236,229,216,.3);border-radius:4px;background:rgba(11,10,9,.6);color:var(--bone);font:600 16px/1 var(--sans);text-decoration:none;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -231,12 +223,12 @@ footer.closing .copied{color:#4a453e}
   <section class="beat1"><p>My mother died with one prayer in her heart.</p></section>
 
   <section class="weje">
-    <figure><img src="/images/film/weje-2013.jpg" alt="Jimi in his Weje years, in a cap and dark glasses, laughing with friends at a party." width="1023" height="1537" loading="lazy"><span class="yr">2013</span></figure>
+    <figure><img src="/images/film/weje-2013-look.jpg" alt="Jimi in his Weje years, in a cap and dark glasses, laughing with friends at a party." width="1023" height="1537" loading="lazy"><span class="yr">2013</span></figure>
     <p>For years after she was gone, I lived as someone else.</p>
   </section>
 
   <section class="apt" data-apt>
-    <div class="frame" data-frame><img src="/images/film/room-2015-1600.jpg" srcset="/images/film/room-2015-1000.jpg 1000w, /images/film/room-2015-1600.jpg 1600w" sizes="(min-width:900px) 88vw, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066"></div>
+    <div class="frame" data-frame><img src="/images/film/room-2015-look-1600.jpg" srcset="/images/film/room-2015-look-1000.jpg 1000w, /images/film/room-2015-look-1600.jpg 1600w" sizes="(min-width:900px) 88vw, 100vw" alt="Jimi’s living room in Toronto in 2015: a sofa and an armchair facing a television on a low wooden cabinet, a wall of windows behind." width="1600" height="1066"></div>
     <button class="enter" type="button" data-enter>Enter the story<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v13M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <p class="enc" data-enc><span class="lead">Then one night in May 2015, alone in front of that same television,</span> <strong>I encountered Jesus Christ.</strong></p>
   </section>
@@ -275,9 +267,10 @@ footer.closing .copied{color:#4a453e}
 </footer>
 
 <div class="player" role="dialog" aria-modal="true" aria-label="Brother Jimi, trailer" data-player hidden>
-  <video playsinline controls preload="none" poster="/images/film/trailer-poster-5.jpg">
-    <source src="/video/brother-jimi-trailer-5.mp4" type="video/mp4">
+  <video playsinline controls preload="none" poster="/images/film/trailer-poster-10.jpg">
+    <source src="/video/brother-jimi-trailer-10.mp4" type="video/mp4">
   </video>
+  <a class="doc" href="https://youtu.be/WbfXyY-1D8I" target="_blank" rel="noopener" data-doc hidden>Watch the full documentary</a>
   <button class="close" type="button" data-close aria-label="Close trailer">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
   </button>
@@ -310,6 +303,9 @@ footer.closing .copied{color:#4a453e}
 (function(){
   var btn=document.querySelector('[data-play]'), p=document.querySelector('[data-player]'),
       v=p.querySelector('video'), x=p.querySelector('[data-close]');
+  var doc=p.querySelector('[data-doc]');
+  v.addEventListener('ended',function(){ doc.hidden=false; });
+  v.addEventListener('play',function(){ doc.hidden=true; });
   function open(){
     p.hidden=false; p.classList.add('on'); document.body.style.overflow='hidden';
     var r=v.play(); if(r&&r.catch) r.catch(function(){});
@@ -330,7 +326,6 @@ footer.closing .copied{color:#4a453e}
     else copied.textContent=url;
   });
   x.addEventListener('click',close);
-  v.addEventListener('ended',close);
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!p.hidden) close(); });
 })();
 
