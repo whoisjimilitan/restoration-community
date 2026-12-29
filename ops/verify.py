@@ -103,6 +103,7 @@ FILES = [
     "images/counsel/by-gods-grace-art.jpg", "images/counsel/by-gods-grace-art-720.jpg", "images/counsel/by-gods-grace-og-art.jpg",
     "images/counsel/choose-the-bright-colour-of-praise-art.jpg", "images/counsel/choose-the-bright-colour-of-praise-art-720.jpg", "images/counsel/choose-the-bright-colour-of-praise-og-art.jpg",
     "images/counsel/i-love-you-jesus-art.jpg", "images/counsel/i-love-you-jesus-art-720.jpg", "images/counsel/i-love-you-jesus-og-art.jpg",
+    "images/counsel/what-does-jesus-see-in-you-art.jpg", "images/counsel/what-does-jesus-see-in-you-art-720.jpg", "images/counsel/what-does-jesus-see-in-you-og-art.jpg",
     "images/partner/listening-phone.jpg", "images/partner/listening-wide.jpg",
     "social/2026-12/2026-12-10-1.jpg", "social/2026-12/2026-12-10-2-ig.jpg", "social/2026-12/2026-12-10-2.jpg",
     "social/2026-12/2026-12-11-1.jpg", "social/2026-12/2026-12-11-2-ig.jpg", "social/2026-12/2026-12-11-2.jpg",
