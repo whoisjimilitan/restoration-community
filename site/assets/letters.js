@@ -43,7 +43,7 @@ window.LETTERS = [
   { date: "2026-12-28", slug: "love-god-above-all", title: "Love God above all" },
   { date: "2026-12-29", slug: "walk-out-of-darkness", title: "Walk out of darkness" },
   { date: "2026-12-30", slug: "look-forward-to-jesus", title: "Look forward to Jesus" },
-  { date: "2026-12-31", slug: "what-does-jesus-see-in-you", title: "What does Jesus see in you?" },
+  { date: "2026-12-31", slug: "what-does-jesus-see-in-you", title: "Who does Jesus see in you?" },
   { date: "2027-01-01", slug: "leave-your-next-to-god", title: "Leave your next to God" }
 ];
 /* Today's letter: the latest one whose date has arrived (5 a.m. Accra time = 05:00 UTC). */
