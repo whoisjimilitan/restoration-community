@@ -45,7 +45,8 @@ window.LETTERS = [
   { date: "2026-12-30", slug: "look-forward-to-jesus", title: "Look forward to Jesus" },
   { date: "2026-12-31", slug: "what-does-jesus-see-in-you", title: "Who does Jesus see in you?" },
   { date: "2027-01-01", slug: "leave-your-next-to-god", title: "Leave your next to God" },
-  { date: "2027-01-02", slug: "dont-take-a-step-back", title: "Don’t take a step back" }
+  { date: "2027-01-02", slug: "dont-take-a-step-back", title: "Don’t take a step back" },
+  { date: "2027-01-03", slug: "let-god-talk-to-you", title: "Let God talk to you" }
 ];
 /* Today's letter: the latest one whose date has arrived (5 a.m. Accra time = 05:00 UTC). */
 window.todaysLetter = function(){
@@ -66,7 +67,7 @@ window.NEEDS = [
   { name: "When God seems silent", slugs: ["nothing-happens-for-nothing", "keep-crying-out-in-faith", "wait-for-gods-time"] },
   { name: "When you can’t let go of the past", slugs: ["look-forward-to-jesus", "your-past-is-over", "plead-guilty-and-be-set-free"] },
   { name: "When someone has hurt you", slugs: ["relationships-approved-by-god", "let-go-of-offence", "do-your-words-build-others-up", "one-anothers-strength"] },
-  { name: "When you feel far from God", slugs: ["love-god-above-all", "our-new-hope", "i-love-you-jesus", "courage-to-commit", "the-most-precious-gift", "visit-jesus-in-his-word", "can-last-minute-faith-save-you", "dont-use-jesus-name-as-a-spell", "let-your-words-be-few", "whole-counsel-or-bits-and-pieces"] },
+  { name: "When you feel far from God", slugs: ["let-god-talk-to-you", "love-god-above-all", "our-new-hope", "i-love-you-jesus", "courage-to-commit", "the-most-precious-gift", "visit-jesus-in-his-word", "can-last-minute-faith-save-you", "dont-use-jesus-name-as-a-spell", "let-your-words-be-few", "whole-counsel-or-bits-and-pieces"] },
   { name: "When you need a miracle", slugs: ["dont-stop-at-the-miracle", "the-best-place-you-can-ever-be", "your-testimony-is-a-weapon"] },
   { name: "On ordinary days", slugs: ["what-does-jesus-see-in-you", "his-mission-should-be-your-mission", "we-need-one-another", "by-gods-grace", "the-sermon-of-your-life", "put-your-faith-into-practice", "where-is-your-treasure"] }
 ];
