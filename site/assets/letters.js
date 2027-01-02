@@ -46,7 +46,8 @@ window.LETTERS = [
   { date: "2026-12-31", slug: "what-does-jesus-see-in-you", title: "Who does Jesus see in you?" },
   { date: "2027-01-01", slug: "leave-your-next-to-god", title: "Leave your next to God" },
   { date: "2027-01-02", slug: "dont-take-a-step-back", title: "Don’t take a step back" },
-  { date: "2027-01-03", slug: "let-god-talk-to-you", title: "Let God talk to you" }
+  { date: "2027-01-03", slug: "let-god-talk-to-you", title: "Let God talk to you" },
+  { date: "2027-01-04", slug: "not-what-it-looks-like", title: "Not what it looks like" }
 ];
 /* Today's letter: the latest one whose date has arrived (5 a.m. Accra time = 05:00 UTC). */
 window.todaysLetter = function(){
@@ -63,7 +64,7 @@ window.NEXT_ENCOUNTER = { label: "Accra, 11 December", href: "/accra", until: "2
    A new letter is added under its need when its week is built; a new need is added here if none fits. */
 window.NEEDS = [
   { name: "When you are afraid", slugs: ["leave-your-next-to-god", "overcome-your-fear", "who-is-sailing-your-boat", "is-your-heart-right-with-god"] },
-  { name: "When life is hard", slugs: ["dont-take-a-step-back", "walk-out-of-darkness", "there-is-hope-for-you", "choose-the-bright-colour-of-praise", "the-person-god-created-you-to-be", "value-in-challenges", "remember-your-dream", "say-what-the-bible-says-about-you", "warfare-and-salvation"] },
+  { name: "When life is hard", slugs: ["not-what-it-looks-like", "dont-take-a-step-back", "walk-out-of-darkness", "there-is-hope-for-you", "choose-the-bright-colour-of-praise", "the-person-god-created-you-to-be", "value-in-challenges", "remember-your-dream", "say-what-the-bible-says-about-you", "warfare-and-salvation"] },
   { name: "When God seems silent", slugs: ["nothing-happens-for-nothing", "keep-crying-out-in-faith", "wait-for-gods-time"] },
   { name: "When you can’t let go of the past", slugs: ["look-forward-to-jesus", "your-past-is-over", "plead-guilty-and-be-set-free"] },
   { name: "When someone has hurt you", slugs: ["relationships-approved-by-god", "let-go-of-offence", "do-your-words-build-others-up", "one-anothers-strength"] },
